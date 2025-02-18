@@ -57,3 +57,33 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 ```python
 python -c "import tensorflow as tf; print(tf.__version__)"
 
+## 2️⃣ Load the Dataset 📂
+
+Now, let’s **load and view the Iris dataset**. The Iris dataset contains flower measurements (sepal length, sepal width, petal length, and petal width) and their corresponding species.
+
+### **📌 Import Required Libraries**
+We need the following libraries to work with the dataset:
+
+```python
+# Import pandas for handling data in table format
+import pandas as pd
+
+# Import the Iris dataset from sklearn library
+from sklearn.datasets import load_iris
+
+# Import train_test_split to split the dataset into training and testing sets
+from sklearn.model_selection import train_test_split
+
+# Import OneHotEncoder to convert categorical labels into numerical format
+from sklearn.preprocessing import OneHotEncoder
+
+# Import TensorFlow for building and training the deep neural network
+import tensorflow as tf
+
+# Import required modules from Keras to build the model
+from tensorflow.keras.models import Sequential  # To define a sequential model
+from tensorflow.keras.layers import Dense       # To add fully connected layers
+
+print("Libraries imported successfully! 🎉")  # Confirm that all required libraries are imported
+
+
