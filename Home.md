@@ -52,8 +52,8 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 
 # 📝 Step-by-Step Guide 📚  
 
-## 1️⃣ Check if TensorFlow/Keras installed 📦
-First, install **TensorFlow/Keras** for building the DNN:  
-
+## 1️⃣ Verify if TensorFlow/Keras installed 📦
+ 
 ```python
-!pip install tensorflow
+python -c "import tensorflow as tf; print(tf.__version__)"
+
