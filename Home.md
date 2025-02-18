@@ -56,6 +56,7 @@ A Deep Neural Network (DNN) is made of **three main parts**:
  
 ```python
 python -c "import tensorflow as tf; print(tf.__version__)"
+```
 
 ## 2️⃣ Load the Dataset 📂
 
