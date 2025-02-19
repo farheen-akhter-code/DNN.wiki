@@ -25,7 +25,7 @@ A **neuron** is the basic unit of a neural network. It **receives input, process
 
 ![Neuron](https://github.com/user-attachments/assets/aee4aa5f-4a4d-488f-b486-d22653bc4450)
 
-## Comparing Neuron with Human brain
+## Comparing Human Brain to Neural Network
 ![hq720](https://github.com/user-attachments/assets/a46ee530-a1bd-4fc0-854a-2e9b7793595c)
 
 ---
