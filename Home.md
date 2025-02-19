@@ -90,8 +90,6 @@ from tensorflow.keras.layers import Dense       # To add fully connected layers
 
 print("Libraries imported successfully! 🎉")  # Confirm that all required libraries are imported
 ```
-# 📌 Load the Dataset  
-
 Now, we load the **Iris dataset** from **scikit-learn** and convert it into a **Pandas DataFrame**.
 
 ## 📌 Load the Dataset in Python
@@ -121,7 +119,7 @@ print("Dataset loaded successfully! 🎉")  # Confirm dataset is loaded
 
 To see the **first five rows** of the dataset, run:
 
-## 📌 View the First Five Rows in Python  
+### 📌 View the First Five Rows in Python  
 
 ```python
 # Display the first 5 rows of the dataset
