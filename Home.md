@@ -23,15 +23,10 @@ Even though the **Iris dataset** is simple, using a **DNN** will help you unders
 ## What is a Neuron? 🧠  
 A **neuron** is the basic unit of a neural network. It **receives input, processes it, and sends output** to the next neuron. Think of it like a brain cell that helps in decision-making!  
 
-### Neural Network Structure 🔗  
-A Deep Neural Network (DNN) is made of **three main parts**:  
-✅ **Input Layer** – Takes in data (like flower measurements).  
-✅ **Hidden Layers** – Learns patterns in the data.  
-✅ **Output Layer** – Predicts the final result (like flower type).  
+![Neuron](https://github.com/user-attachments/assets/aee4aa5f-4a4d-488f-b486-d22653bc4450)
 
-![Neuron Diagram](https://upload.wikimedia.org/wikipedia/com
-![hq720](https://github.com/user-attachments/assets/996776c1-0eca-49f9-b160-ff1acf090b63)
-mons/e/e4/Artificial_neural_network.svg)  
+## Comparing Neuron with Human brain
+![hq720](https://github.com/user-attachments/assets/a46ee530-a1bd-4fc0-854a-2e9b7793595c)
 
 ---
 
@@ -48,7 +43,13 @@ mons/e/e4/Artificial_neural_network.svg)
 ---
 
 ## 📷 Deep Neural Network Visual Representation
-![Deep Neural Network](https://upload.wikimedia.org/wikipedia/commons/e/e4/Artificial_neural_network.svg)  
+![How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019](https://github.com/user-attachments/assets/c5103656-337f-4e24-8aa6-93e62dc9e8a6)
+
+### Neural Network Structure 🔗  
+A Deep Neural Network (DNN) is made of **three main parts**:  
+✅ **Input Layer** – Takes in data (like flower measurements).  
+✅ **Hidden Layers** – Learns patterns in the data.  
+✅ **Output Layer** – Predicts the final result (like flower type).  
 
 ---
 
