@@ -87,7 +87,71 @@ from tensorflow.keras.layers import Dense       # To add fully connected layers
 
 print("Libraries imported successfully! 🎉")  # Confirm that all required libraries are imported
 ```
-# 🏗️ 3️⃣ Build the DNN Model
+# 📌 Load the Dataset  
+
+Now, we load the **Iris dataset** from **scikit-learn** and convert it into a **Pandas DataFrame**.
+
+## 📌 Load the Dataset in Python
+
+```python
+# Import required libraries
+import pandas as pd
+from sklearn.datasets import load_iris
+
+# Load the Iris dataset from sklearn
+iris = load_iris()
+
+# Convert the dataset into a Pandas DataFrame for easier handling
+data = pd.DataFrame(iris.data, columns=iris.feature_names)
+
+# Add the species column (target labels) to the dataset
+data['species'] = iris.target
+
+print("Dataset loaded successfully! 🎉")  # Confirm dataset is loaded
+```
+### 📌 **What Happened?** 🎉  
+
+- We **loaded the Iris dataset** and stored it in a **Pandas DataFrame**.  
+- We **added species labels** to the dataset so we can classify them.  
+
+# 📌 View the Dataset  
+
+To see the **first five rows** of the dataset, run:
+
+## 📌 View the First Five Rows in Python  
+
+```python
+# Display the first 5 rows of the dataset
+display(data.head())  # Shows an overview of the dataset
+```
+### 📌 **What Happened?** 🎉  
+
+We displayed the **first 5 rows** of the dataset, including:  
+
+- **Sepal length**  
+- **Sepal width**  
+- **Petal length**  
+- **Petal width**  
+- **Species classification**  
+
+### 🔹 **Expected Output:**  
+
+| sepal length (cm) | sepal width (cm) | petal length (cm) | petal width (cm) | species |
+|-------------------|----------------|------------------|----------------|---------|
+| 5.1 | 3.5 | 1.4 | 0.2 | 0 |
+| 4.9 | 3.0 | 1.4 | 0.2 | 0 |
+| 4.7 | 3.2 | 1.3 | 0.2 | 0 |
+| 4.6 | 3.1 | 1.5 | 0.2 | 0 |
+| 5.0 | 3.6 | 1.4 | 0.2 | 0 |
+
+### 📌 **What do the species numbers mean?**  
+
+- **0 → Setosa** 🌸  
+- **1 → Versicolor** 🌿  
+- **2 → Virginica** 🌺  
+
+
+## 🏗️ 3️⃣ Build the DNN Model
 
 Now, we create a **Deep Neural Network (DNN)** to classify flowers based on their features.
 
@@ -128,7 +192,7 @@ print("DNN model created successfully! 🎉")  # Confirm model creation
 - The **hidden layer** applies the **ReLU activation function** to learn patterns.  
 - The **output layer** uses the **softmax activation function** to classify the flower into **3 possible species**.  
 
-# 🏋️ 4️⃣ Train the Model  
+## 🏋️ 4️⃣ Train the Model  
 
 Now, it’s time to **train the model**! We’ll run it for **50 epochs** to help the network learn patterns from the dataset.
 
