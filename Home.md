@@ -119,6 +119,7 @@ model = Sequential([
 ])
 
 print("DNN model created successfully! 🎉")  # Confirm model creation
+```
 
 ### 📌 **What Happened?** 🎉  
 
