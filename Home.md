@@ -143,7 +143,7 @@ history = model.fit(X_train, y_train_encoded, epochs=50, batch_size=8, validatio
 - The model **learns patterns** from the **training dataset**.  
 - **Epochs** refer to the **number of times** the model has seen the entire dataset.  
 - The `batch_size=8` means the model processes data in groups of **8 samples** before updating weights.  
-```
+
 # 🎯 5️⃣ Test the Model  
 
 Now, we **evaluate the model** on the **test dataset** to check its accuracy.
