@@ -29,7 +29,9 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 ✅ **Hidden Layers** – Learns patterns in the data.  
 ✅ **Output Layer** – Predicts the final result (like flower type).  
 
-![Neuron Diagram](https://upload.wikimedia.org/wikipedia/commons/e/e4/Artificial_neural_network.svg)  
+![Neuron Diagram](https://upload.wikimedia.org/wikipedia/com
+![hq720](https://github.com/user-attachments/assets/996776c1-0eca-49f9-b160-ff1acf090b63)
+mons/e/e4/Artificial_neural_network.svg)  
 
 ---
 
