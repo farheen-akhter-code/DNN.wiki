@@ -86,5 +86,103 @@ from tensorflow.keras.models import Sequential  # To define a sequential model
 from tensorflow.keras.layers import Dense       # To add fully connected layers
 
 print("Libraries imported successfully! 🎉")  # Confirm that all required libraries are imported
+```
+# 🏗️ 3️⃣ Build the DNN Model
+
+Now, we create a **Deep Neural Network (DNN)** to classify flowers based on their features.
+
+## 📌 Define the DNN Model
+A **DNN** consists of:
+✅ **An input layer** – Takes in 4 features (sepal & petal measurements).  
+✅ **Hidden layers** – Learns patterns from the data.  
+✅ **An output layer** – Predicts 3 classes (Setosa, Versicolor, Virginica).  
+
+```python
+# Import necessary libraries from TensorFlow and Keras
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Dense
+
+# Create the DNN model
+model = Sequential([
+
+    # First Dense layer (input layer)
+    # 10 neurons, activation function: ReLU, input has 4 features (sepal & petal measurements)
+    Dense(10, activation='relu', input_shape=(4,)),
+
+    # Second Dense layer (hidden layer)
+    # 10 neurons, activation function: ReLU
+    Dense(10, activation='relu'),
+
+    # Third Dense layer (output layer)
+    # 3 neurons (one for each flower type), activation function: softmax (used for multi-class classification)
+    Dense(3, activation='softmax')
+])
+
+print("DNN model created successfully! 🎉")  # Confirm model creation
+
+### 📌 **What Happened?** 🎉  
+
+- We built a **Deep Neural Network (DNN)** with **multiple layers**.  
+- The **input layer** takes in **4 numerical features** (sepal & petal measurements).  
+- The **hidden layer** applies the **ReLU activation function** to learn patterns.  
+- The **output layer** uses the **softmax activation function** to classify the flower into **3 possible species**.  
+
+# 🏋️ 4️⃣ Train the Model  
+
+Now, it’s time to **train the model**! We’ll run it for **50 epochs** to help the network learn patterns from the dataset.
+
+## 📌 Train the Model in Python
+
+```python
+# Train the model
+history = model.fit(X_train, y_train_encoded, epochs=50, batch_size=8, validation_split=0.2)
+```
+### 📌 **What Happened?** 🎉  
+
+- The model **learns patterns** from the **training dataset**.  
+- **Epochs** refer to the **number of times** the model has seen the entire dataset.  
+- The `batch_size=8` means the model processes data in groups of **8 samples** before updating weights.  
+```
+# 🎯 5️⃣ Test the Model  
+
+Now, we **evaluate the model** on the **test dataset** to check its accuracy.
+
+## 📌 Evaluate the Model in Python
+
+```python
+# Evaluate the model on test data
+loss, accuracy = model.evaluate(X_test, y_test_encoded)
+
+# Print test accuracy
+print(f"Test Accuracy: {accuracy * 100:.2f}% 🎉")
+```
+### 📌 **What Happened?** 🎉  
+
+- The model **predicts the flower species** based on unseen test data.  
+- The **accuracy score** tells us how well the model classifies new flowers.  
+- If accuracy is **high**, the model is performing well! 🚀  
+
+# 🌟 What’s Next?
+
+Now that you’ve learned **Deep Neural Networks**, here are two powerful networks to explore:
+
+## 🖼️ Convolutional Neural Networks (CNNs)
+
+✅ Used for **image classification** (Face Recognition, Self-Driving Cars 🚗).
+
+![CNN](https://upload.wikimedia.org/wikipedia/commons/6/63/Typical_cnn.png)
+
+## 🔁 Recurrent Neural Networks (RNNs)
+
+✅ Used for **text & speech processing** (Siri, Chatbots, and Language Translation 🗣️).
+
+![RNN](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Recurrent_neural_network_unfold.svg/640px-Recurrent_neural_network_unfold.svg.png)
+
+---
+
+# ❓ Questions? 🤔
+
+If you have any doubts or issues, feel free to ask! Let’s continue our **AI journey**! 🚀🎓
+
 
 
