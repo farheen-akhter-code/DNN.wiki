@@ -35,7 +35,7 @@ Even though the **Iris dataset** is simple, using a **DNN** will help you unders
  
 ---
 
-# 🛠️ Key Terms in Deep Neural Networks 📖  
+## 🛠️ Key Terms in Deep Neural Networks 📖  
 
 | Term | Meaning | Example |
 |------|---------|---------|
@@ -47,10 +47,10 @@ Even though the **Iris dataset** is simple, using a **DNN** will help you unders
 
 ---
 
-🖼️ Deep Neural Network Visual Representation
+## 🖼️ Deep Neural Network Visual Representation
 ![How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019](https://github.com/user-attachments/assets/c5103656-337f-4e24-8aa6-93e62dc9e8a6)
 
-### Neural Network Structure 🔗  
+## Neural Network Structure 🔗  
 A Deep Neural Network (DNN) is made of **three main parts**:  
 ✅ **Input Layer** – Takes in data (like flower measurements).  
 ✅ **Hidden Layers** – Learns patterns in the data.  
@@ -120,7 +120,7 @@ print("Dataset loaded successfully! 🎉")  # Confirm dataset is loaded
 - We **loaded the Iris dataset** and stored it in a **Pandas DataFrame**.  
 - We **added species labels** to the dataset so we can classify them.  
 
-# 📌 View the Dataset  
+## 📌 View the Dataset  
 
 To see the **first five rows** of the dataset, run:
 
@@ -161,7 +161,7 @@ We displayed the **first 5 rows** of the dataset, including:
 
 Now, we create a **Deep Neural Network (DNN)** to classify flowers based on their features.
 
-## 📌 Define the DNN Model
+### 📌 Define the DNN Model
 A **DNN** consists of:
 ✅ **An input layer** – Takes in 4 features (sepal & petal measurements).  
 ✅ **Hidden layers** – Learns patterns from the data.  
@@ -191,7 +191,7 @@ model = Sequential([
 print("DNN model created successfully! 🎉")  # Confirm model creation
 ```
 
-📌 **What Happened?** 🎉  
+### 📌 **What Happened?** 🎉  
 
 - We built a **Deep Neural Network (DNN)** with **multiple layers**.  
 - The **input layer** takes in **4 numerical features** (sepal & petal measurements).  
@@ -202,13 +202,13 @@ print("DNN model created successfully! 🎉")  # Confirm model creation
 
 Now, it’s time to **train the model**! We’ll run it for **50 epochs** to help the network learn patterns from the dataset.
 
-📌 Train the Model in Python
+### 📌 Train the Model in Python
 
 ```python
 # Train the model
 history = model.fit(X_train, y_train_encoded, epochs=50, batch_size=8, validation_split=0.2)
 ```
-📌 **What Happened?** 🎉  
+### 📌 **What Happened?** 🎉  
 
 - The model **learns patterns** from the **training dataset**.  
 - **Epochs** refer to the **number of times** the model has seen the entire dataset.  
@@ -216,7 +216,8 @@ history = model.fit(X_train, y_train_encoded, epochs=50, batch_size=8, validatio
  
 Let’s visualize how well the model is learning by plotting the loss function. The loss shows how much error is left in the model’s predictions.
 
-# Create a graph showing the loss (error) during training
+### Create a graph showing the loss (error) during training
+
 ```python
 plt.plot(history.history['loss'])
 plt.xlabel('Epochs')  # X-axis shows the number of iterations
@@ -227,11 +228,11 @@ plt.show()  # Display the graph
 ```
 Click Run to see the graph.
 
-# 🎯 5️⃣ Test the Model
+## 🎯 5️⃣ Test the Model
 
 Now, we **evaluate the model** on the **test dataset** to check its accuracy.
 
-## 📌 Evaluate the Model in Python
+### 📌 Evaluate the Model in Python
 
 ```python
 # Evaluate the model on test data
@@ -240,7 +241,7 @@ loss, accuracy = model.evaluate(X_test, y_test_encoded)
 # Print test accuracy
 print(f"Test Accuracy: {accuracy * 100:.2f}% 🎉")
 ```
-# 🔮 6️⃣ Make Predictions with the Model  
+## 🔮 6️⃣ Make Predictions with the Model  
 
 Now that our model is trained, let’s use it to **make predictions** on new flower measurements! 🌸  
 
@@ -266,14 +267,14 @@ predicted_class = np.argmax(prediction)
 # Display the result
 print(f"Predicted class: {predicted_class} 🎯")
 
-📌 **What Happened?** 🎉  
+### 📌 **What Happened?** 🎉  
 
 - The model **predicts the flower species** based on unseen test data.  
 - The **accuracy score** tells us how well the model classifies new flowers.  
 - If accuracy is **high**, the model is performing well! 🚀  
 
 ---
-🎯 Wrap-Up: Congratulations!
+# 🎯 Wrap-Up: Congratulations!
 You’ve just built and trained your very first Deep Neural Network (DNN)! Here’s what you accomplished:
 
 Built a simple neural network model.
@@ -305,6 +306,7 @@ To continue your AI journey, try:
 Using real-world datasets like images or text.
 Experimenting with more complex architectures with more hidden layers.
 Trying different activation functions like sigmoid or tanh.
+
 Remember, the sky’s the limit! Keep practicing, and you’ll soon be creating cutting-edge AI models! 🎉
 
 
