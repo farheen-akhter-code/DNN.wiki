@@ -269,6 +269,20 @@ predicted_class = np.argmax(prediction)
 # Display the result
 print(f"Predicted class: {predicted_class} 🎯")
 ```
+### 📌 **Interpret the Prediction**  
+
+The **predicted class** corresponds to one of the species:  
+
+| **Class** | **Species** |
+|-----------|------------|
+| `0` | Setosa 🌸 |
+| `1` | Versicolor 🌿 |
+| `2` | Virginica 🌺 |
+
+### **Example Output**
+```python 
+Predicted class: 0 🎯
+```
 
 ### 📌 **What Happened?** 🎉  
 
