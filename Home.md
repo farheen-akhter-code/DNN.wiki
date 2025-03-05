@@ -13,19 +13,19 @@ Lets build a simple **Deep Neural Network (DNN)** to classify the famous **Iris 
 
 ---
 
-🧠 What is a Deep Neural Network (DNN)? 
+## 🧠 What is a Deep Neural Network (DNN)? 
 
 A Deep Neural Network (DNN) is a type of machine learning model designed to recognize patterns. It is made up of layers of neurons, which are simple mathematical functions that process data. Each neuron receives an input, processes it, and passes the result to the next neuron in the network.
 
-🧠 What is a Neuron? 🌟  
+# 🧠 What is a Neuron? 🌟  
 A **neuron** is the basic unit of a neural network. It **receives input, processes it, and sends output** to the next neuron. Think of it like a brain cell that helps in decision-making!  
 
 ![Neuron](https://github.com/user-attachments/assets/aee4aa5f-4a4d-488f-b486-d22653bc4450)
 
-🚀 Comparing Human Brain with Neural Network 🌟
+# 🚀 Comparing Human Brain with Neural Network 🌟
 ![hq720](https://github.com/user-attachments/assets/a46ee530-a1bd-4fc0-854a-2e9b7793595c)
 
-🚀 Why Use a Deep Neural Network? 🌟
+# 🚀 Why Use a Deep Neural Network? 🌟
 DNNs are powerful models that can **learn complex patterns** in data. They are widely used in:  
 - **Image Recognition** (Face ID, self-driving cars 🚗)  
 - **Speech Recognition** (Siri, Alexa 🎙️)  
@@ -33,8 +33,6 @@ DNNs are powerful models that can **learn complex patterns** in data. They are w
 
 Even though the **Iris dataset** is simple, using a **DNN** will help you understand the basics of **deep learning**, preparing you for more advanced AI projects!  
  
-
-
 ---
 
 # 🛠️ Key Terms in Deep Neural Networks 📖  
@@ -219,7 +217,7 @@ history = model.fit(X_train, y_train_encoded, epochs=50, batch_size=8, validatio
 Let’s visualize how well the model is learning by plotting the loss function. The loss shows how much error is left in the model’s predictions.
 
 # Create a graph showing the loss (error) during training
-```
+```python
 plt.plot(history.history['loss'])
 plt.xlabel('Epochs')  # X-axis shows the number of iterations
 plt.ylabel('Loss')  # Y-axis shows how much error remains
