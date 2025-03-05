@@ -208,6 +208,7 @@ Now, it’s time to **train the model**! We’ll run it for **50 epochs** to hel
 # Train the model
 history = model.fit(X_train, y_train_encoded, epochs=50, batch_size=8, validation_split=0.2)
 ```
+
 ### 📌 **What Happened?** 🎉  
 
 - The model **learns patterns** from the **training dataset**.  
@@ -224,8 +225,8 @@ plt.xlabel('Epochs')  # X-axis shows the number of iterations
 plt.ylabel('Loss')  # Y-axis shows how much error remains
 plt.title('Training Progress')
 plt.show()  # Display the graph
-
 ```
+
 Click Run to see the graph.
 
 ## 🎯 5️⃣ Test the Model
@@ -237,10 +238,10 @@ Now, we **evaluate the model** on the **test dataset** to check its accuracy.
 ```python
 # Evaluate the model on test data
 loss, accuracy = model.evaluate(X_test, y_test_encoded)
-
 # Print test accuracy
 print(f"Test Accuracy: {accuracy * 100:.2f}% 🎉")
 ```
+
 ## 🔮 6️⃣ Make Predictions with the Model  
 
 Now that our model is trained, let’s use it to **make predictions** on new flower measurements! 🌸  
@@ -252,6 +253,7 @@ Now that our model is trained, let’s use it to **make predictions** on new flo
 To predict a **new sample**, we need to provide the model with **sepal length, sepal width, petal length, and petal width**.
 
 ### **📝 Predict on a Single Sample**
+
 ```python
 # Example: New flower measurements (sepal length, sepal width, petal length, petal width)
 import numpy as np
@@ -266,6 +268,7 @@ predicted_class = np.argmax(prediction)
 
 # Display the result
 print(f"Predicted class: {predicted_class} 🎯")
+```
 
 ### 📌 **What Happened?** 🎉  
 
