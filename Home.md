@@ -207,6 +207,7 @@ print("DNN model created successfully! 🎉")  # Confirm model creation
 
 ### 📌 **What Happened?** 🎉  
 
+- Lets understand our code, [View ChatGpt Conversation] (https://chatgpt.com/share/67c90811-dfa8-8008-bd94-c63b3bbc4670).
 - We built a **Deep Neural Network (DNN)** with **multiple layers**.  
 - The **input layer** takes in **4 numerical features** (sepal & petal measurements).  
 - The **hidden layer** applies the **ReLU activation function** to learn patterns.  
