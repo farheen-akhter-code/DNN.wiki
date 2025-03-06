@@ -52,7 +52,8 @@ Even though the **Iris dataset** is simple, using a **DNN** will help you unders
 ![How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019](https://github.com/user-attachments/assets/c5103656-337f-4e24-8aa6-93e62dc9e8a6)
 
 ### Neural Network Structure 🔗  
-A Deep Neural Network (DNN) is made of **three main parts**:  
+A Deep Neural Network (DNN) is made of **three main parts**: 
+ 
 ✅ **Input Layer** – Takes in data (like flower measurements).  
 ✅ **Hidden Layers** – Learns patterns in the data.  
 ✅ **Output Layer** – Predicts the final result (like flower type).  
@@ -172,6 +173,7 @@ Now, we create a **Deep Neural Network (DNN)** to classify flowers based on thei
 
 ### 📌 Define the DNN Model
 A **DNN** consists of:
+
 ✅ **An input layer** – Takes in 4 features (sepal & petal measurements). 
  
 ✅ **Hidden layers** – Learns patterns from the data.  
