@@ -32,8 +32,6 @@ DNNs are powerful models that can **learn complex patterns** in data. They are w
 - **Medical Diagnosis** (Detecting diseases from X-rays 🏥)  
 
 Even though the **Iris dataset** is simple, using a **DNN** will help you understand the basics of **deep learning**, preparing you for more advanced AI projects!  
- 
----
 
 ## 🛠️ Key Terms in Deep Neural Networks 📖  
 
@@ -44,8 +42,6 @@ Even though the **Iris dataset** is simple, using a **DNN** will help you unders
 | **Epochs** 🔄 | The number of times the model sees the entire dataset. | Practicing math 50 times to improve 📚 |
 | **Optimizer** ⚙️ | Adjusts weights to improve learning. | Adjusting basketball shots to score more 🏀 |
 | **Loss Function** ❌ | Measures how wrong predictions are. | A test score showing mistakes |
-
----
 
 ## 🖼️ Deep Neural Network Visual Representation
 ![How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019](https://github.com/user-attachments/assets/c5103656-337f-4e24-8aa6-93e62dc9e8a6)
@@ -310,13 +306,9 @@ Now that you’ve learned **Deep Neural Networks**, here are two powerful networ
 
 ✅ Used for **image classification** (Face Recognition, Self-Driving Cars 🚗).
 
-![CNN](https://upload.wikimedia.org/wikipedia/commons/6/63/Typical_cnn.png)
-
 ## 🔁 Recurrent Neural Networks (RNNs)
 
 ✅ Used for **text & speech processing** (Siri, Chatbots, and Language Translation 🗣️).
-
-![RNN](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Recurrent_neural_network_unfold.svg/640px-Recurrent_neural_network_unfold.svg.png)
 
 To continue your AI journey, try:
 
@@ -325,7 +317,6 @@ Experimenting with more complex architectures with more hidden layers.
 Trying different activation functions like sigmoid or tanh.
 
 Remember, the sky’s the limit! Keep practicing, and you’ll soon be creating cutting-edge AI models! 🎉
-
 
 ---
 
