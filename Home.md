@@ -59,22 +59,23 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 
 ---
 
-## 📝 Step-by-Step Guide 📚  
+## 💻 Step-by-Step Tutorial: Building Your First DNN  
 
-## 1️⃣ Verify if TensorFlow/Keras installed 📦
+### 🚀 Step 1: Open Google Colab
+Go to [Google Colab](https://colab.research.google.com/).
+Click on + New Notebook to create a new notebook.
+
+### Verify if TensorFlow/Keras installed 📦
  
 ```python
 python -c "import tensorflow as tf; print(tf.__version__)"
 ```
+### 📦 Step 2: Install and Import Libraries
 
-## 2️⃣ Load the Dataset 📂
-
-Now, let’s **load and view the Iris dataset**. The Iris dataset contains flower measurements (sepal length, sepal width, petal length, and petal width) and their corresponding species.
-
-### **📌 Import Required Libraries**
-We need the following libraries to work with the dataset:
+First, let’s import the libraries we need. We will use TensorFlow for building the DNN and NumPy for handling data.
 
 ```python
+
 # Import pandas for handling data in table format
 import pandas as pd
 
@@ -96,9 +97,13 @@ from tensorflow.keras.layers import Dense       # To add fully connected layers
 
 print("Libraries imported successfully! 🎉")  # Confirm that all required libraries are imported
 ```
-Now, we load the **Iris dataset** from **scikit-learn** and convert it into a **Pandas DataFrame**.
+Click Run to load the libraries.
 
-## 📌 Load the Dataset in Python
+## 📊 Step 3: Load the Dataset 📂
+
+Now, let’s **load and view the Iris dataset**. The Iris dataset contains flower measurements (sepal length, sepal width, petal length, and petal width) and their corresponding species. We load the **Iris dataset** from **scikit-learn** and convert it into a **Pandas DataFrame**.
+
+### 📌 Load the Dataset in Python
 
 ```python
 # Import required libraries
@@ -158,7 +163,7 @@ We displayed the **first 5 rows** of the dataset, including:
 - **2 → Virginica** 🌺  
 
 
-## 🏗️ 3️⃣ Build the DNN Model
+## 🏗️ Step 4: Build the DNN Model
 
 Now, we create a **Deep Neural Network (DNN)** to classify flowers based on their features.
 
@@ -199,7 +204,7 @@ print("DNN model created successfully! 🎉")  # Confirm model creation
 - The **hidden layer** applies the **ReLU activation function** to learn patterns.  
 - The **output layer** uses the **softmax activation function** to classify the flower into **3 possible species**.  
 
-## 🏋️ 4️⃣ Train the Model  
+## 🏋️ Step 5: Train the Model  
 
 Now, it’s time to **train the model**! We’ll run it for **50 epochs** to help the network learn patterns from the dataset.
 
@@ -230,7 +235,7 @@ plt.show()  # Display the graph
 
 Click Run to see the graph.
 
-## 🎯 5️⃣ Test the Model
+## 🎯Step 6: Test the Model
 
 Now, we **evaluate the model** on the **test dataset** to check its accuracy.
 
@@ -243,11 +248,9 @@ loss, accuracy = model.evaluate(X_test, y_test_encoded)
 print(f"Test Accuracy: {accuracy * 100:.2f}% 🎉")
 ```
 
-## 🔮 6️⃣ Make Predictions with the Model  
+## 🔮 Step 7: Make Predictions with the Model  
 
 Now that our model is trained, let’s use it to **make predictions** on new flower measurements! 🌸  
-
----
 
 📌 **Predict a New Flower’s Species**  
 
