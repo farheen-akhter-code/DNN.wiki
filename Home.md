@@ -98,7 +98,9 @@ from tensorflow.keras.layers import Dense       # To add fully connected layers
 
 print("Libraries imported successfully! 🎉")  # Confirm that all required libraries are imported
 ```
+
 Click Run to load the libraries.
+
 ---
 ## 📊 Step 3: Load the Dataset 📂
 
@@ -130,8 +132,6 @@ print("Dataset loaded successfully! 🎉")  # Confirm dataset is loaded
 ### 📌 View the Dataset  
 
 To see the **first five rows** of the dataset, run:
-
-### 📌 View the First Five Rows in Python  
 
 ```python
 # Display the first 5 rows of the dataset
@@ -170,8 +170,10 @@ Now, we create a **Deep Neural Network (DNN)** to classify flowers based on thei
 
 ### 📌 Define the DNN Model
 A **DNN** consists of:
-✅ **An input layer** – Takes in 4 features (sepal & petal measurements).  
+✅ **An input layer** – Takes in 4 features (sepal & petal measurements). 
+ 
 ✅ **Hidden layers** – Learns patterns from the data.  
+
 ✅ **An output layer** – Predicts 3 classes (Setosa, Versicolor, Virginica).  
 
 ```python
@@ -235,8 +237,9 @@ plt.show()  # Display the graph
 ```
 
 Click Run to see the graph.
+
 ---
-## 🎯Step 6: Test the Model
+## 🎯 Step 6: Test the Model
 
 Now, we **evaluate the model** on the **test dataset** to check its accuracy.
 
@@ -307,15 +310,15 @@ Now you can apply what you’ve learned to more complex datasets and problems. �
 
 ---
 
-# 🌟 What’s Next?
+## 🌟 What’s Next?
 
 Now that you’ve learned **Deep Neural Networks**, here are two powerful networks to explore:
 
-## 🖼️ Convolutional Neural Networks (CNNs)
+### 🖼️ Convolutional Neural Networks (CNNs)
 
 ✅ Used for **image classification** (Face Recognition, Self-Driving Cars 🚗).
 
-## 🔁 Recurrent Neural Networks (RNNs)
+### 🔁 Recurrent Neural Networks (RNNs)
 
 ✅ Used for **text & speech processing** (Siri, Chatbots, and Language Translation 🗣️).
 
@@ -329,7 +332,7 @@ Remember, the sky’s the limit! Keep practicing, and you’ll soon be creating 
 
 ---
 
-# ❓ Questions? 🤔
+## ❓ Questions? 🤔
 
 If you have any doubts or issues, feel free to ask! Let’s continue our **AI journey**! 🚀🎓
 
