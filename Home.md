@@ -25,9 +25,6 @@ A Deep Neural Network (DNN) is a type of machine learning model designed to reco
 ### What is a Neuron?
 A **neuron** is the basic unit of a neural network. It **receives input, processes it, and sends output** to the next neuron. Think of it like a brain cell that helps in decision-making!  
 
-### Comparing Human Brain with Neural Network
-![hq720](https://github.com/user-attachments/assets/a46ee530-a1bd-4fc0-854a-2e9b7793595c)
-
 ### Why Use a Deep Neural Network?
 DNNs are powerful models that can **learn complex patterns** in data. They are widely used in:  
 - **Image Recognition** (Face ID, self-driving cars 🚗)  
@@ -47,6 +44,7 @@ Even though the **Iris dataset** is simple, using a **DNN** will help you unders
 | **Loss Function** ❌ | Measures how wrong predictions are. | A test score showing mistakes |
 
 ### 🖼️ Deep Neural Network Visual Representation
+
 ![How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019](https://github.com/user-attachments/assets/c5103656-337f-4e24-8aa6-93e62dc9e8a6)
 
 ### Neural Network Structure 🔗  
