@@ -70,6 +70,7 @@ Click on + New Notebook to create a new notebook.
 ```python
 python -c "import tensorflow as tf; print(tf.__version__)"
 ```
+---
 ### 📦 Step 2: Install and Import Libraries
 
 First, let’s import the libraries we need. We will use TensorFlow for building the DNN and NumPy for handling data.
@@ -98,7 +99,7 @@ from tensorflow.keras.layers import Dense       # To add fully connected layers
 print("Libraries imported successfully! 🎉")  # Confirm that all required libraries are imported
 ```
 Click Run to load the libraries.
-
+---
 ## 📊 Step 3: Load the Dataset 📂
 
 Now, let’s **load and view the Iris dataset**. The Iris dataset contains flower measurements (sepal length, sepal width, petal length, and petal width) and their corresponding species. We load the **Iris dataset** from **scikit-learn** and convert it into a **Pandas DataFrame**.
@@ -126,7 +127,7 @@ print("Dataset loaded successfully! 🎉")  # Confirm dataset is loaded
 - We **loaded the Iris dataset** and stored it in a **Pandas DataFrame**.  
 - We **added species labels** to the dataset so we can classify them.  
 
-## 📌 View the Dataset  
+### 📌 View the Dataset  
 
 To see the **first five rows** of the dataset, run:
 
@@ -161,7 +162,7 @@ We displayed the **first 5 rows** of the dataset, including:
 - **0 → Setosa** 🌸  
 - **1 → Versicolor** 🌿  
 - **2 → Virginica** 🌺  
-
+---
 
 ## 🏗️ Step 4: Build the DNN Model
 
@@ -203,7 +204,7 @@ print("DNN model created successfully! 🎉")  # Confirm model creation
 - The **input layer** takes in **4 numerical features** (sepal & petal measurements).  
 - The **hidden layer** applies the **ReLU activation function** to learn patterns.  
 - The **output layer** uses the **softmax activation function** to classify the flower into **3 possible species**.  
-
+---
 ## 🏋️ Step 5: Train the Model  
 
 Now, it’s time to **train the model**! We’ll run it for **50 epochs** to help the network learn patterns from the dataset.
@@ -234,7 +235,7 @@ plt.show()  # Display the graph
 ```
 
 Click Run to see the graph.
-
+---
 ## 🎯Step 6: Test the Model
 
 Now, we **evaluate the model** on the **test dataset** to check its accuracy.
@@ -247,7 +248,7 @@ loss, accuracy = model.evaluate(X_test, y_test_encoded)
 # Print test accuracy
 print(f"Test Accuracy: {accuracy * 100:.2f}% 🎉")
 ```
-
+---
 ## 🔮 Step 7: Make Predictions with the Model  
 
 Now that our model is trained, let’s use it to **make predictions** on new flower measurements! 🌸  
