@@ -63,9 +63,9 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 
 ### 🚀 Step 1: Open Google Colab
 
-<a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer" >Google Colab</a>
+1. Go to <a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer" >Google Colab</a>
 
-Click on + New Notebook to create a new notebook.
+2. Click on + New Notebook to create a new notebook.
 
 ### Verify if TensorFlow/Keras installed 📦
  
@@ -104,7 +104,7 @@ print("Libraries imported successfully! 🎉")  # Confirm that all required libr
 Click Run to load the libraries.
 
 ---
-## 📊 Step 3: Load the Dataset 📂
+## 📊 Step 3: Load the Dataset 
 
 Now, let’s **load and view the Iris dataset**. The Iris dataset contains flower measurements (sepal length, sepal width, petal length, and petal width) and their corresponding species. We load the **Iris dataset** from **scikit-learn** and convert it into a **Pandas DataFrame**.
 
