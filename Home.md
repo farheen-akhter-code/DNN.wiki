@@ -203,7 +203,7 @@ model = Sequential([
 print("DNN model created successfully! 🎉")  # Confirm model creation
 ```
 
-### 📌 **What Happened?** 🎉  
+### 📌 **What Happened?**
 
 - Lets understand our code,[View ChatGPT Conversation](https://chatgpt.com/share/67c90811-dfa8-8008-bd94-c63b3bbc4670)
 - We built a **Deep Neural Network (DNN)** with **multiple layers**.  
@@ -222,7 +222,7 @@ Now, it’s time to **train the model**! We’ll run it for **50 epochs** to hel
 history = model.fit(X_train, y_train_encoded, epochs=50, batch_size=8, validation_split=0.2)
 ```
 
-### 📌 **What Happened?** 🎉  
+### 📌 **What Happened?** 
 
 - The model **learns patterns** from the **training dataset**.  
 - **Epochs** refer to the **number of times** the model has seen the entire dataset.  
@@ -296,7 +296,7 @@ The **predicted class** corresponds to one of the species:
 Predicted class: 0 🎯
 ```
 
-### 📌 **What Happened?** 🎉  
+### 📌 **What Happened?** 
 
 - The model **predicts the flower species** based on unseen test data.  
 - The **accuracy score** tells us how well the model classifies new flowers.  
