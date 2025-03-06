@@ -64,6 +64,9 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 
 1. Go to <a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer" >Google Colab</a>
 
+➡️ **Right-click the link and select "Open Link in New Tab"**  
+➡️ **Or press `CTRL + Click` (Windows/Linux) or `CMD + Click` (Mac)**
+
 2. Click on + New Notebook to create a new notebook.
 
 ### Verify if TensorFlow/Keras installed 📦
@@ -316,19 +319,20 @@ Now you can apply what you’ve learned to more complex datasets and problems. �
 
 Now that you’ve learned **Deep Neural Networks**, here are two powerful networks to explore:
 
-### 🖼️ Convolutional Neural Networks (CNNs)
+- ### 🖼️ Convolutional Neural Networks (CNNs)
 
-✅ Used for **image classification** (Face Recognition, Self-Driving Cars 🚗).
+  ✅ Used for **image classification** (Face Recognition, Self-Driving Cars 🚗).
 
-### 🔁 Recurrent Neural Networks (RNNs)
+- ### 🔁 Recurrent Neural Networks (RNNs)
 
-✅ Used for **text & speech processing** (Siri, Chatbots, and Language Translation 🗣️).
+  ✅ Used for **text & speech processing** (Siri, Chatbots, and Language 
+  Translation 🗣️).
 
 To continue your AI journey, try:
 
-Using real-world datasets like images or text.
-Experimenting with more complex architectures with more hidden layers.
-Trying different activation functions like sigmoid or tanh.
+- Using real-world datasets like images or text.
+- Experimenting with more complex architectures with more hidden layers.
+- Trying different activation functions like sigmoid or tanh.
 
 Remember, the sky’s the limit! Keep practicing, and you’ll soon be creating cutting-edge AI models! 🎉
 
