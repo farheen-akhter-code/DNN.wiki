@@ -319,11 +319,11 @@ Now you can apply what you’ve learned to more complex datasets and problems. �
 
 Now that you’ve learned **Deep Neural Networks**, here are two powerful networks to explore:
 
-- ### 🖼️ Convolutional Neural Networks (CNNs)
+- #### 🖼️ Convolutional Neural Networks (CNNs)
 
   ✅ Used for **image classification** (Face Recognition, Self-Driving Cars 🚗).
 
-- ### 🔁 Recurrent Neural Networks (RNNs)
+- #### 🔁 Recurrent Neural Networks (RNNs)
 
   ✅ Used for **text & speech processing** (Siri, Chatbots, and Language 
   Translation 🗣️).
