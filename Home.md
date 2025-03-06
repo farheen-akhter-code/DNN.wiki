@@ -4,7 +4,7 @@ Welcome to the ultimate hands-on workshop where you’ll learn how to build and 
 
 Lets build a simple **Deep Neural Network (DNN)** to classify the famous **Iris dataset**.
 
-## 🖥️ Workshop Goal 🎓
+## 🖥️ Workshop Goal
 
 ✅ Understand what a Deep Neural Network (DNN) is and how it works.
 
@@ -22,13 +22,13 @@ Lets build a simple **Deep Neural Network (DNN)** to classify the famous **Iris 
 
 A Deep Neural Network (DNN) is a type of machine learning model designed to recognize patterns. It is made up of layers of neurons, which are simple mathematical functions that process data. Each neuron receives an input, processes it, and passes the result to the next neuron in the network.
 
-### 🧠 What is a Neuron? 🌟  
+### What is a Neuron?
 A **neuron** is the basic unit of a neural network. It **receives input, processes it, and sends output** to the next neuron. Think of it like a brain cell that helps in decision-making!  
 
-### 🚀 Comparing Human Brain with Neural Network 🌟
+### Comparing Human Brain with Neural Network
 ![hq720](https://github.com/user-attachments/assets/a46ee530-a1bd-4fc0-854a-2e9b7793595c)
 
-### 🚀 Why Use a Deep Neural Network? 🌟
+### Why Use a Deep Neural Network?
 DNNs are powerful models that can **learn complex patterns** in data. They are widely used in:  
 - **Image Recognition** (Face ID, self-driving cars 🚗)  
 - **Speech Recognition** (Siri, Alexa 🎙️)  
@@ -36,7 +36,7 @@ DNNs are powerful models that can **learn complex patterns** in data. They are w
 
 Even though the **Iris dataset** is simple, using a **DNN** will help you understand the basics of **deep learning**, preparing you for more advanced AI projects!  
 
-### 🛠️ Key Terms in Deep Neural Networks 📖  
+### 🛠️ Key Terms in Deep Neural Networks
 
 | Term | Meaning | Example |
 |------|---------|---------|
@@ -69,7 +69,7 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 
 2. Click on + New Notebook to create a new notebook.
 
-### Verify if TensorFlow/Keras installed 📦
+### Verify if TensorFlow/Keras installed
  
 ```python
 python -c "import tensorflow as tf; print(tf.__version__)"
@@ -128,7 +128,7 @@ data['species'] = iris.target
 
 print("Dataset loaded successfully! 🎉")  # Confirm dataset is loaded
 ```
-### 📌 **What Happened?** 🎉  
+### 📌 **What Happened?**
 - Let's understand our code, [View ChatGPT Conversation](https://chatgpt.com/share/67c906e3-6300-8008-8dc1-d5aa700b0dce).
 - We **loaded the Iris dataset** and stored it in a **Pandas DataFrame**.  
 - We **added species labels** to the dataset so we can classify them.  
@@ -141,7 +141,7 @@ To see the **first five rows** of the dataset, run:
 # Display the first 5 rows of the dataset
 display(data.head())  # Shows an overview of the dataset
 ```
-### 📌 **What Happened?** 🎉  
+### 📌 **What Happened?** 
 
 We displayed the **first 5 rows** of the dataset, including:  
 
@@ -260,7 +260,7 @@ print(f"Test Accuracy: {accuracy * 100:.2f}% 🎉")
 ---
 ## 🔮 Step 7: Make Predictions with the Model  
 
-Now that our model is trained, let’s use it to **make predictions** on new flower measurements! 🌸  
+Now that our model is trained, let’s use it to **make predictions** on new flower measurements!
 
 📌 **Predict a New Flower’s Species**  
 
@@ -316,7 +316,7 @@ Now you can apply what you’ve learned to more complex datasets and problems. �
 
 ---
 
-## 🌟 What’s Next?
+## 🏁 What’s Next?
 
 Now that you’ve learned **Deep Neural Networks**, here are two powerful networks to explore:
 
@@ -339,9 +339,10 @@ Remember, the sky’s the limit! Keep practicing, and you’ll soon be creating 
 
 ---
 
-## ❓ Questions? 🤔
-
-If you have any doubts or issues, feel free to ask! Let’s continue our **AI journey**! 🚀🎓
+## 📚 Additional Resources
+[TensorFlow Documentation](https://www.tensorflow.org/)
+[Keras Documentation](https://keras.io/)
+[Deep Learning Book by Ian Goodfellow](https://www.deeplearningbook.org/)
 
 
 
