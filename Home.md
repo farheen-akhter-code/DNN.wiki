@@ -48,7 +48,7 @@ Even though the **Iris dataset** is simple, using a **DNN** will help you unders
 ![How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019](https://github.com/user-attachments/assets/c5103656-337f-4e24-8aa6-93e62dc9e8a6)
 
 
-Source: Google Images, 2019. Retrieved from [https://www.researchgate.net/figure/How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019_fig1_338015239](https://www.researchgate.net/figure/How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019_fig1_338015239)
+Source: Google Images, 2019. Retrieved from [Image Link](https://www.researchgate.net/figure/How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019_fig1_338015239)
 
 ### Neural Network Structure 🔗  
 A Deep Neural Network (DNN) is made of **three main parts**: 
