@@ -5,27 +5,32 @@ Welcome to the ultimate hands-on workshop where you’ll learn how to build and 
 Lets build a simple **Deep Neural Network (DNN)** to classify the famous **Iris dataset**.
 
 ## 🖥️ Workshop Goal 🎓
+
 ✅ Understand what a Deep Neural Network (DNN) is and how it works.
+
 ✅ Build your own simple DNN to predict outputs from input data.
+
 ✅ Learn how to train the DNN using real-world data.
+
 ✅ Make predictions on the Iris dataset using the trained model.
+
 ✅ Visualize the training process and the results.  
 
 ---
 
-# 🧠 What is a Deep Neural Network (DNN)? 
+## 🧠 What is a Deep Neural Network (DNN)? 
 
 A Deep Neural Network (DNN) is a type of machine learning model designed to recognize patterns. It is made up of layers of neurons, which are simple mathematical functions that process data. Each neuron receives an input, processes it, and passes the result to the next neuron in the network.
 
-## 🧠 What is a Neuron? 🌟  
+### 🧠 What is a Neuron? 🌟  
 A **neuron** is the basic unit of a neural network. It **receives input, processes it, and sends output** to the next neuron. Think of it like a brain cell that helps in decision-making!  
 
 ![Neuron](https://github.com/user-attachments/assets/aee4aa5f-4a4d-488f-b486-d22653bc4450)
 
-## 🚀 Comparing Human Brain with Neural Network 🌟
+### 🚀 Comparing Human Brain with Neural Network 🌟
 ![hq720](https://github.com/user-attachments/assets/a46ee530-a1bd-4fc0-854a-2e9b7793595c)
 
-## 🚀 Why Use a Deep Neural Network? 🌟
+### 🚀 Why Use a Deep Neural Network? 🌟
 DNNs are powerful models that can **learn complex patterns** in data. They are widely used in:  
 - **Image Recognition** (Face ID, self-driving cars 🚗)  
 - **Speech Recognition** (Siri, Alexa 🎙️)  
@@ -33,7 +38,7 @@ DNNs are powerful models that can **learn complex patterns** in data. They are w
 
 Even though the **Iris dataset** is simple, using a **DNN** will help you understand the basics of **deep learning**, preparing you for more advanced AI projects!  
 
-## 🛠️ Key Terms in Deep Neural Networks 📖  
+### 🛠️ Key Terms in Deep Neural Networks 📖  
 
 | Term | Meaning | Example |
 |------|---------|---------|
@@ -43,10 +48,10 @@ Even though the **Iris dataset** is simple, using a **DNN** will help you unders
 | **Optimizer** ⚙️ | Adjusts weights to improve learning. | Adjusting basketball shots to score more 🏀 |
 | **Loss Function** ❌ | Measures how wrong predictions are. | A test score showing mistakes |
 
-## 🖼️ Deep Neural Network Visual Representation
+### 🖼️ Deep Neural Network Visual Representation
 ![How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019](https://github.com/user-attachments/assets/c5103656-337f-4e24-8aa6-93e62dc9e8a6)
 
-## Neural Network Structure 🔗  
+### Neural Network Structure 🔗  
 A Deep Neural Network (DNN) is made of **three main parts**:  
 ✅ **Input Layer** – Takes in data (like flower measurements).  
 ✅ **Hidden Layers** – Learns patterns in the data.  
@@ -54,7 +59,7 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 
 ---
 
-# 📝 Step-by-Step Guide 📚  
+## 📝 Step-by-Step Guide 📚  
 
 ## 1️⃣ Verify if TensorFlow/Keras installed 📦
  
