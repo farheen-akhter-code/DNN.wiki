@@ -62,7 +62,9 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 ## 💻 Step-by-Step Tutorial: Building Your First DNN  
 
 ### 🚀 Step 1: Open Google Colab
-Go to [Google Colab](https://colab.research.google.com/).
+
+<a href="https://colab.research.google.com/" target="_blank">Google Colab</a>
+
 Click on + New Notebook to create a new notebook.
 
 ### Verify if TensorFlow/Keras installed 📦
