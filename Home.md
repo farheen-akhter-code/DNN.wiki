@@ -301,7 +301,7 @@ Predicted class: 0 🎯
 - If accuracy is **high**, the model is performing well! 🚀  
 
 ---
-# 🎯 Wrap-Up: Congratulations!
+## 🎯 Wrap-Up: Congratulations!
 You’ve just built and trained your very first Deep Neural Network (DNN)! Here’s what you accomplished:
 
 Built a simple neural network model.
