@@ -129,7 +129,7 @@ data['species'] = iris.target
 print("Dataset loaded successfully! 🎉")  # Confirm dataset is loaded
 ```
 ### 📌 **What Happened?** 🎉  
-
+- Let's understand our code, [View ChatGPT Conversation](https://chatgpt.com/share/67c905b3-ded0-8008-bb98-eb586acb358d)
 - We **loaded the Iris dataset** and stored it in a **Pandas DataFrame**.  
 - We **added species labels** to the dataset so we can classify them.  
 
