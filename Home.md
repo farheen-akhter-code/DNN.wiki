@@ -45,7 +45,7 @@ Even though the **Iris dataset** is simple, using a **DNN** will help you unders
 
 ### 🖼️ Deep Neural Network Visual Representation
 
-<img src="https://github.com/user-attachments/assets/c5103656-337f-4e24-8aa6-93e62dc9e8a6" alt="How Neural Network relates with Human Brain" width="400">
+<img src="https://github.com/user-attachments/assets/c5103656-337f-4e24-8aa6-93e62dc9e8a6" alt="How Neural Network relates with Human Brain" width="700">
 
 Source: Google Images, 2019. Retrieved from [Image Link](https://www.researchgate.net/figure/How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019_fig1_338015239)
 
@@ -245,7 +245,7 @@ The following graph shows the **loss (error) reduction** during training. The lo
 
 ![Training Progress - Loss Reduction](https://github.com/user-attachments/assets/cb39433e-788d-44e3-bfa7-a5b6af02a496)
 
-The **X-axis (Epochs)** represents the number of training iterations, and the **Y-axis (Loss)** represents the remaining error in the model’s predictions. The decreasing trend indicates that the model is learning and improving!
+- The **X-axis (Epochs)** represents the number of training iterations, and the **Y-axis (Loss)** represents the remaining error in the model’s predictions. - - The decreasing trend indicates that the model is learning and improving!
 
 Click ▶ **Run** the training process to see this graph dynamically in your notebook.
 
