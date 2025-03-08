@@ -243,7 +243,7 @@ plt.show()  # Display the graph
 
 The following graph shows the **loss (error) reduction** during training. The loss function helps us understand how well the Deep Neural Network (DNN) is learning over time.
 
-![Training Progress - Loss Reduction](https://github.com/user-attachments/assets/cb39433e-788d-44e3-bfa7-a5b6af02a496)
+<img src="https://github.com/user-attachments/assets/cb39433e-788d-44e3-bfa7-a5b6af02a496" alt="Training Progress - Loss Reduction" width="700">
 
 - The **X-axis (Epochs)** represents the number of training iterations, and the **Y-axis (Loss)** represents the remaining error in the model’s predictions. - - The decreasing trend indicates that the model is learning and improving!
 
