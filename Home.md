@@ -45,8 +45,7 @@ Even though the **Iris dataset** is simple, using a **DNN** will help you unders
 
 ### 🖼️ Deep Neural Network Visual Representation
 
-![How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019](https://github.com/user-attachments/assets/c5103656-337f-4e24-8aa6-93e62dc9e8a6)
-
+<img src="https://github.com/user-attachments/assets/c5103656-337f-4e24-8aa6-93e62dc9e8a6" alt="How Neural Network relates with Human Brain" width="400">
 
 Source: Google Images, 2019. Retrieved from [Image Link](https://www.researchgate.net/figure/How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019_fig1_338015239)
 
@@ -104,7 +103,7 @@ from tensorflow.keras.layers import Dense       # To add fully connected layers
 print("Libraries imported successfully! 🎉")  # Confirm that all required libraries are imported
 ```
 
-Click Run to load the libraries.
+Click ▶ **Run** to load the libraries.
 
 ---
 ## 📊 Step 3: Load the Dataset 
@@ -241,7 +240,7 @@ plt.title('Training Progress')
 plt.show()  # Display the graph
 ```
 
-Click Run to see the graph.
+Click ▶ **Run** to see the graph.
 
 ---
 ## 🎯 Step 6: Test the Model
@@ -339,8 +338,11 @@ Remember, the sky’s the limit! Keep practicing, and you’ll soon be creating 
 ---
 
 ## 📚 Additional Resources
+
 [TensorFlow Documentation](https://www.tensorflow.org/)
+
 [Keras Documentation](https://keras.io/)
+
 [Deep Learning Book by Ian Goodfellow](https://www.deeplearningbook.org/)
 
 
