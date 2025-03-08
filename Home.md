@@ -224,7 +224,7 @@ history = model.fit(X_train, y_train_encoded, epochs=50, batch_size=8, validatio
 
 ### 📌 **What Happened?** 
 
-- Lets understand our code,[View ChatGPT Conversation] (https://chatgpt.com/share/67cb97b0-cc34-8008-a86f-c8bb76ad6758)
+- Lets understand our code,[View ChatGPT Conversation](https://chatgpt.com/share/67cb97b0-cc34-8008-a86f-c8bb76ad6758)
 - The model **learns patterns** from the **training dataset**.  
 - **Epochs** refer to the **number of times** the model has seen the entire dataset.  
 - The `batch_size=8` means the model processes data in groups of **8 samples** before updating weights. 
