@@ -87,6 +87,7 @@ Neural networks power many AI applications, including:
 ✅ **Chatbots & AI assistants** (Siri, ChatGPT)  
 
 By using forward and backward propagation, AI **learns and improves over time**, just like humans learning from experience.
+
 ---
 ## 🔍 2. Hands-on: Exploring a Real Dataset
 
