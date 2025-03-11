@@ -72,7 +72,9 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 1️⃣ Open your browser and go to **[Google Colab](https://colab.research.google.com/)**.
 
 2️⃣ Click **+ New notebook**.
+
 ---
+
 ## 💾 3. Loading the Iris Dataset
 
 ### Step 2: Add a New Code Cell
@@ -81,7 +83,7 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 
 2️⃣ Copy and paste the following code into the new code cell.
 
-[View ChatGPT Conversation](https://chatgpt.com/share/67c906e3-6300-8008-8dc1-d5aa700b0dce)
+[ChatGPT Code Conversation](https://chatgpt.com/share/67c906e3-6300-8008-8dc1-d5aa700b0dce)
 
 ```python
 import pandas as pd
@@ -103,7 +105,7 @@ print("Dataset loaded successfully! 🎉")
 
 ### Step 4: Add a New Code Cell
 
-[View ChatGPT Conversation](https://chatgpt.com/share/67c90811-dfa8-8008-bd94-c63b3bbc4670)
+[ChatGPT Code Conversation](https://chatgpt.com/share/67c90811-dfa8-8008-bd94-c63b3bbc4670)
 
 ```python
 from tensorflow.keras.models import Sequential
@@ -128,7 +130,7 @@ print("DNN model created successfully! 🎉")
 
 ### Step 6: Add a New Code Cell
 
-[View ChatGPT Conversation](https://chatgpt.com/share/67cb97b0-cc34-8008-a86f-c8bb76ad6758)
+[ChatGPT Code Conversation](https://chatgpt.com/share/67cb97b0-cc34-8008-a86f-c8bb76ad6758)
 
 ```python
 from sklearn.model_selection import train_test_split
@@ -149,9 +151,12 @@ history = model.fit(X_train, y_train_encoded, epochs=50, batch_size=8, validatio
 ▶ Click **Run** ▶ to train the model.
 
 ---
+
 ## 📈 6. Visualizing Training Progress
 
 ### Step 8: Add a New Code Cell
+
+[ChatGPT Code Conversation](https://chatgpt.com/share/67cfa74e-b278-8008-8861-7c27a38e8f5f)
 
 ```python
 import matplotlib.pyplot as plt
@@ -175,9 +180,12 @@ The following graph shows the **loss (error) reduction** during training. The lo
 - The decreasing trend indicates that the model is learning and improving!
 
 ---
+
 ## 🏆 7. Evaluating the Model
 
 ### Step 10: Add a New Code Cell
+
+[ChatGPT Code Conversation](https://chatgpt.com/share/67cfa6c0-43d8-8008-9a03-b6bd05ffbebb)
 
 ```python
 loss, accuracy = model.evaluate(X_test, y_test_encoded)
@@ -189,9 +197,12 @@ print(f"Test Accuracy: {accuracy * 100:.2f}% 🎉")
 ▶ Click **Run** ▶ to check the model's performance.
 
 ---
+
 ## 🔮 8. Making Predictions
 
 ### Step 12: Add a New Code Cell
+
+[ChatGPT Code Conversation](https://chatgpt.com/share/67cfa5c0-d644-8008-9a02-9c1180e2f9c6)
 
 ```python
 import numpy as np
