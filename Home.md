@@ -9,10 +9,15 @@
 ## 📌 What You Will Learn 🧠💡
 
 ✅ What datasets are and why they matter 📂
+
 ✅ How to **prepare and process** real-world data 🔍
+
 ✅ How to **build** a Deep Neural Network 🏗️
+
 ✅ How to **train and evaluate** the DNN 🔄
+
 ✅ How to **visualize** training results 📈
+
 ✅ Hands-on coding with **Google Colab** for easy Python use 💻
 
 ---
@@ -54,7 +59,9 @@ Source: [Google Images](https://www.researchgate.net/figure/How-Neural-Network-r
 A Deep Neural Network (DNN) is made of **three main parts**: 
  
 ✅ **Input Layer** – Takes in data (like flower measurements).  
+
 ✅ **Hidden Layers** – Learns patterns in the data.  
+
 ✅ **Output Layer** – Predicts the final result (like flower type).  
 
 ---
@@ -63,6 +70,7 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 ### 🚀 Step 1: Open [Google Colab](https://colab.research.google.com/)
 
 1️⃣ Open your browser and go to **[Google Colab](https://colab.research.google.com/)**.
+
 2️⃣ Click **+ New notebook**.
 ---
 ## 💾 3. Loading the Iris Dataset
@@ -70,6 +78,7 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 ### Step 2: Add a New Code Cell
 
 1️⃣ Click **+ Code** in the top left to add a new code cell.
+
 2️⃣ Copy and paste the following code into the new code cell.
 
 [View ChatGPT Conversation](https://chatgpt.com/share/67c906e3-6300-8008-8dc1-d5aa700b0dce)
@@ -86,6 +95,7 @@ print("Dataset loaded successfully! 🎉")
 ```
 
 ### Step 3: Run the Code
+
 ▶ Click **Run** ▶ and check the output!
 
 ---
@@ -153,6 +163,7 @@ plt.show()
 ```
 
 ### Step 9: Run the Code
+
 ▶ Click **Run** ▶ to visualize the learning curve.
 
 The following graph shows the **loss (error) reduction** during training. The loss function helps us understand how well the Deep Neural Network (DNN) is learning over time.
@@ -176,6 +187,7 @@ print(f"Test Accuracy: {accuracy * 100:.2f}% 🎉")
 ### Step 11: Run the Code
 
 ▶ Click **Run** ▶ to check the model's performance.
+
 ---
 ## 🔮 8. Making Predictions
 
@@ -193,6 +205,7 @@ print(f"Predicted class: {predicted_class} 🎯")
 ### Step 13: Run the Code
 
 ▶ Click **Run** ▶ to predict a flower species.
+
 ---
 ## 🎉 Wrap-Up & Next Steps
 
@@ -204,11 +217,11 @@ print(f"Predicted class: {predicted_class} 🎯")
 ✅ Evaluated its accuracy 📊
 ✅ Made predictions 🎯
 
-📌 **Next Steps:**
+## 📌 **Next Steps:**
 
 - Try different datasets 📂
 - Experiment with model architectures 🏗️
-- Tune hyperparameters for better accuracy ⚙️
+- Tune hyper parameters for better accuracy ⚙️
 
 📚 **Additional AI Resources:**
 
