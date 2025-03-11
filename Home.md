@@ -34,17 +34,11 @@ A neuron (also called a node or unit) is the basic building block of a neural ne
 
 Source: [Google Images](https://medium.com/data-science-365/overview-of-a-neural-networks-learning-process-61690a502fa)
 
-### How a Neural Network Learns 🔗 
+### 🧠 How a Neural Network Learns 🔗 
  
 💡 Think: How do these concepts work together to train an AI model? 🤔
-Lets understand it step by step.
 
-## **Understanding Neural Network Learning: Forward and Backward Propagation**
-
-## **Introduction**
 Neural networks are a fundamental part of artificial intelligence (AI). They learn by adjusting their internal settings based on data. This process involves two main steps: **forward propagation** (making predictions) and **backward propagation** (learning from mistakes). 
-
----
 
 ### 🚀 Step 1: Forward Propagation (Making Predictions)
 Forward propagation is the process of passing inputs through the network to generate predictions.
@@ -93,7 +87,6 @@ Neural networks power many AI applications, including:
 ✅ **Chatbots & AI assistants** (Siri, ChatGPT)  
 
 By using forward and backward propagation, AI **learns and improves over time**, just like humans learning from experience.
-
 ---
 ## 🔍 2. Hands-on: Exploring a Real Dataset
 
