@@ -232,13 +232,13 @@ print(f"Predicted class: {predicted_class} 🎯")
 
 ✅ Made predictions 🎯
 
-📌 **Next Steps:**
+📌 **Next Steps**
 
 - Try different datasets 📂
 - Experiment with model architectures 🏗️
 - Tune hyper parameters for better accuracy ⚙️
 
-📚 **Additional AI Resources:**
+📚 **Additional AI Resources**
 
 - [TensorFlow Documentation](https://www.tensorflow.org/)
 - [Keras Documentation](https://keras.io/)
