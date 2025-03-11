@@ -240,8 +240,8 @@ print(f"Predicted class: {predicted_class} 🎯")
 
 📚 **Additional AI Resources:**
 
-- [[TensorFlow Documentation](https://www.tensorflow.org/)](https://www.tensorflow.org/)
-- [[Keras Documentation](https://keras.io/)](https://keras.io/)
-- [[Deep Learning Book by Ian Goodfellow](https://www.deeplearningbook.org/)](https://www.deeplearningbook.org/)
+- [TensorFlow Documentation](https://www.tensorflow.org/)
+- [Keras Documentation](https://keras.io/)
+- [Deep Learning Book by Ian Goodfellow](https://www.deeplearningbook.org/)
 
 🚀 Keep learning and see you at the next workshop! 🎉
