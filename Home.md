@@ -1,8 +1,10 @@
 # 🚀✨ Ultimate Deep Neural Network (DNN) Workshop for Beginners! 🌸✨
 ---
+
 ## 🎯 Goal
 
 📊 Learn how to **build, train, and visualize** a Deep Neural Network (DNN) using TensorFlow and Keras. No prior experience needed—just bring your curiosity and creativity! 🚀
+
 ---
 ## 📌 What You Will Learn 🧠💡
 
@@ -14,6 +16,7 @@
 ✅ Hands-on coding with **Google Colab** for easy Python use 💻
 
 ---
+
 ## 📚 1. Key Terminologies in Deep Neural Networks 🧠
 
 ### What are the Essential DNN Concepts? 🤖
