@@ -39,14 +39,14 @@ Source: [Google Images](https://medium.com/data-science-365/overview-of-a-neural
 💡 Think: How do these concepts work together to train an AI model? 🤔
 Lets understand it step by step.
 
-# **Understanding Neural Network Learning: Forward and Backward Propagation**
+## **Understanding Neural Network Learning: Forward and Backward Propagation**
 
 ## **Introduction**
 Neural networks are a fundamental part of artificial intelligence (AI). They learn by adjusting their internal settings based on data. This process involves two main steps: **forward propagation** (making predictions) and **backward propagation** (learning from mistakes). 
 
 ---
 
-### 🚀 Step 1: Forward Propagation (Making Predictions)**
+### 🚀 Step 1: Forward Propagation (Making Predictions)
 Forward propagation is the process of passing inputs through the network to generate predictions.
 
 ### **How It Works**
@@ -66,13 +66,13 @@ If we are predicting whether it will rain:
 - **Hidden Layer Processing**: Mathematical operations adjust these numbers.
 - **Output**: "Yes, it will rain" (Prediction).
 
-### 🚀 Step 2: Loss Function (Measuring Mistakes)**
+### 🚀 Step 2: Loss Function (Measuring Mistakes)
 
 The prediction is compared to the actual answer. The **loss function** calculates how far off the prediction was:
 - A **low loss** means the prediction was close.
 - A **high loss** means the network needs improvement.
 
-### 🚀 Step 3: Backward Propagation (Learning from Mistakes)**
+### 🚀 Step 3: Backward Propagation (Learning from Mistakes)
 
 Backward propagation adjusts the network to reduce mistakes.
 
@@ -83,9 +83,7 @@ Backward propagation adjusts the network to reduce mistakes.
    - The **optimizer** updates the weights using **gradient descent** (a technique to find the best values).
 3. **Repeat Until Accurate**: The process repeats multiple times, gradually improving accuracy.
 
----
-
-### 🚀 Step 4: Why This Matters**
+### 🚀 Step 4: Why This Matters
 
 Neural networks power many AI applications, including:
 
