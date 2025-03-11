@@ -223,9 +223,13 @@ print(f"Predicted class: {predicted_class} 🎯")
 🎯 Congratulations! You’ve just built and trained your first Deep Neural Network! 🚀
 
 ✅ Loaded and prepared the dataset 📂
+
 ✅ Built a deep learning model 🏗️
+
 ✅ Trained the model 🔄
+
 ✅ Evaluated its accuracy 📊
+
 ✅ Made predictions 🎯
 
 ## 📌 **Next Steps:**
