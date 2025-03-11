@@ -232,7 +232,7 @@ print(f"Predicted class: {predicted_class} 🎯")
 
 ✅ Made predictions 🎯
 
-## 📌 **Next Steps:**
+📌 **Next Steps:**
 
 - Try different datasets 📂
 - Experiment with model architectures 🏗️
