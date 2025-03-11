@@ -67,7 +67,7 @@ A Deep Neural Network (DNN) is made of **three main parts**:
 ---
 ## 🔍 2. Hands-on: Exploring a Real Dataset
 
-### 🚀 Step 1: Open [Google Colab](https://colab.research.google.com/)
+### 🚀 Step 1: Open Google Colab
 
 1️⃣ Open your browser and go to **[Google Colab](https://colab.research.google.com/)**.
 
