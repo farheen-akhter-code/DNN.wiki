@@ -24,45 +24,77 @@
 
 ## 📚 1. Key Terminologies in Deep Neural Networks 🧠
 
-### What are the Essential DNN Concepts? 🤖
+### 🧠 What is a Neuron?
 
-Understanding the key terminologies in Deep Neural Networks (DNN) is crucial before building and training models. Here are some fundamental concepts:
-
-🔹 Neurons – The building blocks of neural networks that receive inputs, process them, and produce outputs. 🧠
-
-🔹 Layers – Different levels in a neural network, including input, hidden, and output layers. 🏗️
-
-🔹 Activation Function – Determines whether a neuron should activate or not (e.g., ReLU, Sigmoid, Softmax). ⚡
-
-🔹 Weights & Biases – Parameters that are adjusted during training to improve predictions. ⚖️
-
-🔹 Forward Propagation – The process of passing input data through the network to generate an output. ➡️
-
-🔹 Loss Function – Measures how well the network's predictions match the actual values (e.g., Mean Squared Error, Cross-Entropy Loss). ❌
-
-🔹 Optimizer – A method for adjusting weights and biases to minimize loss (e.g., Adam, SGD). 🔄
-
-🔹 Backpropagation – The technique used to update network parameters by propagating errors backward. 🔙
-
-🔹 Epochs & Batch Size – Defines how many times the network trains on the entire dataset and how much data is processed at a time. 🔁
-
-💡 Think: How do these concepts work together to train an AI model? 🤔
+A neuron (also called a node or unit) is the basic building block of a neural network, similar to how a neuron in the human brain processes information. It takes in inputs, performs a mathematical operation, and then produces an output.
 
 ### 🖼️ Deep Neural Network Visual Representation
 
-<img src="https://github.com/user-attachments/assets/c5103656-337f-4e24-8aa6-93e62dc9e8a6" alt="How Neural Network relates with Human Brain" width="700">
+<img width="400" alt="Screenshot 2025-03-11 at 3 33 33 PM" src="https://github.com/user-attachments/assets/4bdbeb87-510b-40b2-b3ff-5c4d446146eb" />
 
-Source: [Google Images](https://www.researchgate.net/figure/How-Neural-Network-relate-with-Human-Brain-Source-Google-Images-2019_fig1_338015239)
+Source: [Google Images](https://medium.com/data-science-365/overview-of-a-neural-networks-learning-process-61690a502fa)
 
-### Neural Network Structure 🔗 
+### How a Neural Network Learns 🔗 
  
-A Deep Neural Network (DNN) is made of **three main parts**: 
- 
-✅ **Input Layer** – Takes in data (like flower measurements).  
+💡 Think: How do these concepts work together to train an AI model? 🤔
+Lets understand it step by step.
 
-✅ **Hidden Layers** – Learns patterns in the data.  
+# **Understanding Neural Network Learning: Forward and Backward Propagation**
 
-✅ **Output Layer** – Predicts the final result (like flower type).  
+## **Introduction**
+Neural networks are a fundamental part of artificial intelligence (AI). They learn by adjusting their internal settings based on data. This process involves two main steps: **forward propagation** (making predictions) and **backward propagation** (learning from mistakes). 
+
+---
+
+### 🚀 Step 1: Forward Propagation (Making Predictions)**
+Forward propagation is the process of passing inputs through the network to generate predictions.
+
+### **How It Works**
+1. **Input Layer**: The network receives raw data (e.g., temperature, humidity).
+
+2. **Hidden Layers**:
+   - Each neuron applies a **weighted sum** to the inputs.
+   - The result passes through an **activation function** that helps decide which information is important.
+
+3. **Output Layer**: The final result (prediction) is generated.
+
+### **Example**
+
+If we are predicting whether it will rain:
+
+- **Input**: Humidity = 80%, Temperature = 25°C
+- **Hidden Layer Processing**: Mathematical operations adjust these numbers.
+- **Output**: "Yes, it will rain" (Prediction).
+
+### 🚀 Step 2: Loss Function (Measuring Mistakes)**
+
+The prediction is compared to the actual answer. The **loss function** calculates how far off the prediction was:
+- A **low loss** means the prediction was close.
+- A **high loss** means the network needs improvement.
+
+### 🚀 Step 3: Backward Propagation (Learning from Mistakes)**
+
+Backward propagation adjusts the network to reduce mistakes.
+
+### **How It Works**
+
+1. **Error Calculation**: The loss function determines how wrong the prediction was.
+2. **Weight Adjustment**:
+   - The **optimizer** updates the weights using **gradient descent** (a technique to find the best values).
+3. **Repeat Until Accurate**: The process repeats multiple times, gradually improving accuracy.
+
+---
+
+### 🚀 Step 4: Why This Matters**
+
+Neural networks power many AI applications, including:
+
+✅ **Self-driving cars** (object detection)  
+✅ **Facial recognition** (unlocking phones)  
+✅ **Medical diagnosis** (detecting diseases)  
+✅ **Chatbots & AI assistants** (Siri, ChatGPT)  
+
+By using forward and backward propagation, AI **learns and improves over time**, just like humans learning from experience.
 
 ---
 ## 🔍 2. Hands-on: Exploring a Real Dataset
