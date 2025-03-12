@@ -164,9 +164,13 @@ print(f"Predicted Class: {predicted_class} 🎯")
 🎯 Congratulations! You’ve just built and trained your first Deep Neural Network on HPC! 🚀
 
 ✅ Loaded and prepared the dataset 📂
+
 ✅ Built a deep learning model optimized for multi-GPU HPC training 🏗️
+
 ✅ Trained the model using distributed computing 🔄
+
 ✅ Evaluated its accuracy on Places365 📊
+
 ✅ Made predictions using the trained model 🎯
 
 📌 **Next Steps**
