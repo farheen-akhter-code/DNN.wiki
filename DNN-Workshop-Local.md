@@ -30,7 +30,7 @@ A neuron (also called a node or unit) is the basic building block of a neural ne
 
 ### 🖼️ Deep Neural Network Visual Representation
 
-<img width="500" alt="Screenshot 2025-03-11 at 3 33 33 PM" src="https://github.com/user-attachments/assets/4bdbeb87-510b-40b2-b3ff-5c4d446146eb" />
+<img width="600" alt="Screenshot 2025-03-11 at 3 33 33 PM" src="https://github.com/user-attachments/assets/4bdbeb87-510b-40b2-b3ff-5c4d446146eb" />
 
 Source: [Google Images](https://medium.com/data-science-365/overview-of-a-neural-networks-learning-process-61690a502fa)
 
