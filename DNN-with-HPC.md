@@ -77,6 +77,7 @@ Once logged in:
 - In the **Image selection**, pick **Stack PyTorch 2**.
 
 4️⃣ After logging in, Welcome to JupyterLab.
+
 ---
 
 ## 🔍 **2. Hands-on: Loading a Large Dataset on HPC**
