@@ -1,0 +1,162 @@
+# 🚀✨ High-Performance Computing (HPC) Deep Neural Network (DNN) Workshop! 🌟✨
+
+## 🎯 **Goal**
+📊 Learn how to build, train, and visualize a **Deep Neural Network (DNN)** using **PyTorch and HPC**. We will use the **Places365 dataset** and leverage **multi-GPU distributed training** on **CSUSB's HPC cluster**. No prior experience is needed—just bring your curiosity and creativity! 🚀
+
+---
+
+## 📌 **What You Will Learn** 🧠💡  
+
+✅ Understanding large datasets and their significance 📂  
+
+✅ Preparing and processing real-world data at scale 🔍 
+ 
+✅ Building a **Deep Neural Network** optimized for **HPC** 🏗️ 
+ 
+✅ Training and evaluating a **DNN using multi-GPU acceleration** 🔄  
+
+✅ Visualizing training results 📈  
+
+✅ Hands-on coding with **PyTorch, DistributedDataParallel (DDP), and HPC** 💻  
+
+---
+
+## 📚 **1. Key Terminologies in Deep Neural Networks** 🧠  
+
+### 🔑 Key Terminologies in High-Performance Computing (HPC)
+
+#### 🚀 **Parallel Computing**
+
+- The technique of performing multiple computations simultaneously using multiple processors or cores.
+- Essential for deep learning models, allowing faster training by distributing workloads across GPUs or nodes.
+
+#### 🚀 **Distributed Computing**
+
+- Splitting tasks across multiple nodes (computers) in an HPC cluster to enhance computational efficiency.
+- Used in deep learning for training large models with massive datasets.
+
+#### 🚀 **GPUs (Graphics Processing Units)**
+
+- Specialized processors that accelerate deep learning tasks.
+- Enable parallel computations and improve the efficiency of matrix operations in neural networks.
+
+#### 🚀 **CUDA (Compute Unified Device Architecture)**
+
+- A parallel computing platform by NVIDIA that enables GPUs to execute complex computations efficiently.
+- Used for optimizing deep learning training on HPC.
+
+#### 🚀 **Tensor Cores**
+
+- Hardware components within modern GPUs designed to accelerate matrix multiplications, crucial for AI workloads.
+- Provide significant speedups in deep learning computations.
+
+#### 🚀 **Data Parallelism vs. Model Parallelism**
+
+- **Data Parallelism**: Distributes the dataset across multiple GPUs while each GPU trains the same model.
+- **Model Parallelism**: Splits the neural network model across multiple GPUs to handle larger architectures that do not fit into a single GPU.
+
+#### 🚀 **Batch Size and Mini-Batch Processing**
+- **Batch Size**: The number of training samples processed at a time.
+- **Mini-Batch Processing**: Splits the dataset into smaller chunks to optimize GPU memory usage and computation speed.
+
+#### 🚀 **Why These Concepts Matter?**
+- These HPC concepts **enable large-scale AI training**, reducing training times from weeks to hours.
+- They allow deep learning models to **scale efficiently**, making cutting-edge AI research possible.
+
+By leveraging **parallel processing, distributed computing, and GPU acceleration**, we can train deep learning models on massive datasets faster than ever before! 🚀  
+
+---
+
+## 🔍 **2. Hands-on: Loading a Large Dataset on HPC**
+
+### 🚀 Step 1: Log in to CSUSB's HPC
+
+
+### 📂 Step 2: Load the Places365 Dataset
+```python
+import torch
+import torchvision
+import torchvision.transforms as transforms
+
+# Check GPU availability
+device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+
+# Define dataset transformation
+transform = transforms.Compose([
+    transforms.Resize((256, 256)),
+    transforms.ToTensor(),
+    transforms.Normalize((0.5,), (0.5,))
+])
+
+# Load Places365 dataset
+train_dataset = torchvision.datasets.Places365(root="/scratch/datasets", split='train-standard', download=True, transform=transform)
+test_dataset = torchvision.datasets.Places365(root="/scratch/datasets", split='val', download=True, transform=transform)
+
+# Create DataLoader for efficient processing
+train_loader = torch.utils.data.DataLoader(train_dataset, batch_size=512, shuffle=True, num_workers=16, pin_memory=True)
+test_loader = torch.utils.data.DataLoader(test_dataset, batch_size=512, shuffle=False, num_workers=16, pin_memory=True)
+
+print(f"Dataset Loaded: Places365 with {len(train_dataset)} training images")
+```
+
+---
+
+## 🏗️ **3. Building and Training a Deep Neural Network on HPC**
+
+### 🚀 Step 3: Define a CNN Model
+```python
+import torch.nn as nn
+import torch.optim as optim
+
+class DeepCNN(nn.Module):
+    def __init__(self):
+        super(DeepCNN, self).__init__()
+        self.conv1 = nn.Conv2d(3, 64, kernel_size=3, stride=1, padding=1)
+        self.relu = nn.ReLU()
+        self.conv2 = nn.Conv2d(64, 128, kernel_size=3, stride=1, padding=1)
+        self.pool = nn.MaxPool2d(2, 2)
+        self.fc1 = nn.Linear(128 * 128 * 128, 1024)
+        self.fc2 = nn.Linear(1024, 365)
+    
+    def forward(self, x):
+        x = self.pool(self.relu(self.conv1(x)))
+        x = self.pool(self.relu(self.conv2(x)))
+        x = x.view(-1, 128 * 128 * 128)
+        x = self.relu(self.fc1(x))
+        x = self.fc2(x)
+        return x
+
+model = DeepCNN().to(device)
+print("Model created!")
+```
+
+### 🚀 Step 4: Evaluate Model on Test Data
+
+```python
+correct = 0
+total = 0
+with torch.no_grad():
+    for inputs, labels in test_loader:
+        inputs, labels = inputs.to(device), labels.to(device)
+        outputs = model(inputs)
+        _, predicted = torch.max(outputs, 1)
+        total += labels.size(0)
+        correct += (predicted == labels).sum().item()
+
+accuracy = 100 * correct / total
+print(f"Test Accuracy: {accuracy:.2f}% 🎯")
+```
+
+### 🚀 Step 5: Making Predictions
+
+```python
+import numpy as np
+
+new_sample = torch.randn(1, 3, 256, 256).to(device)  # Generate a random test image
+prediction = model(new_sample)
+predicted_class = torch.argmax(prediction, 1).item()
+print(f"Predicted Class: {predicted_class} 🎯")
+```
+
+---
+
