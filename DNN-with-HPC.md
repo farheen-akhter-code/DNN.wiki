@@ -70,6 +70,9 @@ By leveraging **parallel processing, distributed computing, and GPU acceleration
 
 
 ### 📂 Step 2: Load the Places365 Dataset
+
+[Chatgpt Code Conversation](https://chatgpt.com/share/67d0f4af-9c8c-8008-b2ae-4ca613a0ec40)
+
 ```python
 import torch
 import torchvision
@@ -101,6 +104,9 @@ print(f"Dataset Loaded: Places365 with {len(train_dataset)} training images")
 ## 🏗️ **3. Building and Training a Deep Neural Network on HPC**
 
 ### 🚀 Step 3: Define a CNN Model
+
+[ChatGpt Code Conversation](https://chatgpt.com/share/67d0f4fb-3dc4-8008-8f9e-a42de947400a)
+
 ```python
 import torch.nn as nn
 import torch.optim as optim
@@ -130,6 +136,8 @@ print("Model created!")
 
 ### 🚀 Step 4: Evaluate Model on Test Data
 
+[ChatGpt Code Conversation](https://chatgpt.com/share/67d0f58d-e518-8008-b987-d1f14a7de503)
+
 ```python
 correct = 0
 total = 0
@@ -147,6 +155,8 @@ print(f"Test Accuracy: {accuracy:.2f}% 🎯")
 ## 🔮 5. Making Predictions
 
 ### 🚀 Step 5: Making Predictions
+
+[ChatGpt Code Conversation](https://chatgpt.com/share/67d0f617-6f1c-8008-8acb-11e241fd52f9)
 
 ```python
 import numpy as np
