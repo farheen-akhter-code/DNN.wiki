@@ -40,17 +40,26 @@ Source: [Google Images](https://medium.com/data-science-365/overview-of-a-neural
 
 Neural networks are a fundamental part of artificial intelligence (AI). They learn by adjusting their internal settings based on data. This process involves two main steps: **forward propagation** (making predictions) and **backward propagation** (learning from mistakes). 
 
+- Neurons – The building blocks of neural networks that receive inputs, process them, and produce outputs. 🧠
+- Layers – Different levels in a neural network, including input, hidden, and output layers. 🏗️
+- Activation Function – Determines whether a neuron should activate or not (e.g., ReLU, Sigmoid, Softmax). ⚡
+- Weights & Biases – Parameters that are adjusted during training to improve predictions. ⚖️
+- Forward Propagation – The process of passing input data through the network to generate an output. ➡️
+- Loss Function – Measures how well the network's predictions match the actual values (e.g., Mean Squared Error, Cross-Entropy Loss). ❌
+- Optimizer – A method for adjusting weights and biases to minimize loss (e.g., Adam, SGD). 🔄
+- Backpropagation – The technique used to update network parameters by propagating errors backward. 🔙
+- Epochs & Batch Size – Defines how many times the network trains on the entire dataset and how much data is processed at a time. 🔁
+
 ### 🚀 Step 1: Forward Propagation (Making Predictions)
+
 Forward propagation is the process of passing inputs through the network to generate predictions.
 
 ### **How It Works**
-1. **Input Layer**: The network receives raw data (e.g., temperature, humidity).
-
-2. **Hidden Layers**:
+- **Input Layer**: The network receives raw data (e.g., temperature, humidity).
+- **Hidden Layers**:
    - Each neuron applies a **weighted sum** to the inputs.
    - The result passes through an **activation function** that helps decide which information is important.
-
-3. **Output Layer**: The final result (prediction) is generated.
+- **Output Layer**: The final result (prediction) is generated.
 
 ### **Example**
 
@@ -72,10 +81,10 @@ Backward propagation adjusts the network to reduce mistakes.
 
 ### **How It Works**
 
-1. **Error Calculation**: The loss function determines how wrong the prediction was.
-2. **Weight Adjustment**:
+- **Error Calculation**: The loss function determines how wrong the prediction was.
+- **Weight Adjustment**:
    - The **optimizer** updates the weights using **gradient descent** (a technique to find the best values).
-3. **Repeat Until Accurate**: The process repeats multiple times, gradually improving accuracy.
+- **Repeat Until Accurate**: The process repeats multiple times, gradually improving accuracy.
 
 ### 🚀 Step 4: Why This Matters
 
@@ -122,7 +131,7 @@ print("Dataset loaded successfully! 🎉")
 
 ### Step 3: Run the Code
 
-▶ Click **Run** ▶ and check the output!
+1️⃣ Click Run ▶️ and check the output!
 
 ---
 ## 🏗️ 4. Building the DNN Model
@@ -147,7 +156,7 @@ print("DNN model created successfully! 🎉")
 
 ### Step 5: Run the Code
 
-▶ Click **Run** ▶ to create the model.
+1️⃣ Click Run ▶️  to create the model.
 
 ---
 ## 🎯 5. Training the DNN Model
@@ -172,7 +181,7 @@ history = model.fit(X_train, y_train_encoded, epochs=50, batch_size=8, validatio
 
 ### Step 7: Run the Code
 
-▶ Click **Run** ▶ to train the model.
+1️⃣ Click Run ▶️  to train the model.
 
 ---
 
@@ -193,7 +202,7 @@ plt.show()
 
 ### Step 9: Run the Code
 
-▶ Click **Run** ▶ to visualize the learning curve.
+1️⃣ Click Run ▶️ to visualize the learning curve.
 
 The following graph shows the **loss (error) reduction** during training. The loss function helps us understand how well the Deep Neural Network (DNN) is learning over time.
 
@@ -218,7 +227,7 @@ print(f"Test Accuracy: {accuracy * 100:.2f}% 🎉")
 
 ### Step 11: Run the Code
 
-▶ Click **Run** ▶ to check the model's performance.
+1️⃣ Click Run ▶️  to check the model's performance.
 
 ---
 
@@ -239,10 +248,10 @@ print(f"Predicted class: {predicted_class} 🎯")
 
 ### Step 13: Run the Code
 
-▶ Click **Run** ▶ to predict a flower species.
+1️⃣ Click Run ▶️ to predict a flower species.
 
 ---
-## 🎉 Wrap-Up & Next Steps
+## 🎉 9. Wrap-Up & Next Steps
 
 🎯 Congratulations! You’ve just built and trained your first Deep Neural Network! 🚀
 
@@ -256,11 +265,7 @@ print(f"Predicted class: {predicted_class} 🎯")
 
 ✅ Made predictions 🎯
 
-📌 **Next Steps**
-
-- Try different datasets 📂
-- Experiment with model architectures 🏗️
-- Tune hyper parameters for better accuracy ⚙️
+📌 **Next Steps**: Try different datasets 📂, Experiment with model architectures 🏗️
 
 📚 **Additional AI Resources**
 
