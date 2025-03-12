@@ -68,7 +68,7 @@ By leveraging **parallel processing, distributed computing, and GPU acceleration
 
 We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code. Follow these steps to access JupyterHub on HPC.
 
-🚀 Step 1: Log In to HPC with CI Logon 🔐
+🚀 **Step 1**: Log In to HPC with CI Logon 🔐
 
 Let’s get you authenticated! Here’s how:
 
@@ -84,7 +84,7 @@ Choose "California State University, San Bernardino" 🎓 from the dropdown.
 Check "Remember this selection" to save time next login. ✅
 Click Log On to proceed. 🚀
 
-🖥️ Step 2: Launch Your JupyterHub Server
+🖥️ **Step 2**: Launch Your JupyterHub Server
 
 Now that you’re logged in, let’s start Jupyter on HPC!
 
@@ -102,11 +102,9 @@ Once logged in:
 Click the big orange Start button to launch your Jupyter environment! 🎉
 Stopping Your Server: When finished, go to File > Hub Control Panel > Stop Server to properly exit.
 
-### ❓ Why Use 2 GPU Cores and RTX A5000?
-We are working with **huge datasets** that require powerful GPUs for efficient computation. 
 2️⃣ Start Your Server! 🚀
 
-🏃‍♀️ Step 3: Get to Work in JupyterHub
+🏃‍♀️ **Step 3**: Get to Work in JupyterHub
 
 Your HPC Jupyter environment is ready—let’s start coding!
 
@@ -129,12 +127,16 @@ Type your Python code and press Shift + Enter to run.
 
 Save often to keep your work safe! 💾
 
+### ❓ Why Use 2 GPU Cores and RTX A5000?
+We are working with **huge datasets** that require powerful GPUs for efficient computation. 
+
 ### 📂 Step 3: Load the Places365 Dataset
 
-### 🏞️ **Places365** (PyTorch)
+🏞️ **Places365** (PyTorch)
 - A large-scale dataset used for **scene classification**.
 - Contains **~1.8 million** images spanning **365 categories**.
 - Needs **significant GPU power** for training deep neural networks.
+
 [Chatgpt Code Conversation](https://chatgpt.com/share/67d0f4af-9c8c-8008-b2ae-4ca613a0ec40)
 
 ```python
@@ -233,7 +235,7 @@ print(f"Predicted Class: {predicted_class} 🎯")
 
 ---
 
-## 🎉 Wrap-Up & Next Steps
+## 🎉 6. Wrap-Up & Next Steps
 
 🎯 Congratulations! You’ve just built and trained your first Deep Neural Network on HPC! 🚀
 
@@ -247,22 +249,11 @@ print(f"Predicted Class: {predicted_class} 🎯")
 
 ✅ Made predictions using the trained model 🎯
 
-📌 **Next Steps**
+📌 **Next Workshop** : Try different datasets Experiment with datasets like OpenImagesV6 or other large-scale AI datasets 📂.
 
-🔹 Try different datasets 📂 – Experiment with datasets like OpenImagesV6 or other large-scale AI datasets.
+### **🔗 Additional AI Resources** 📚
 
-🔹 Experiment with model architectures 🏗️ – Try deeper CNNs, Vision Transformers (ViTs), or other state-of-the-art models.
-
-🔹 Tune hyperparameters for better accuracy ⚙️ – Adjust batch sizes, learning rates, optimizers, and augmentations to improve performance.
-
-📚 **Additional Resources**
-
-🔹 [NVIDIA CUDA & Tensor Cores Guide](https://developer.nvidia.com/cuda-zone)
-
-🔹 [Microsoft Learn - HPC & AI Training](https://learn.microsoft.com/en-us/training/paths/high-performance-computing-ai/)
-
-🔹 [AWS Machine Learning Training](https://aws.amazon.com/training/learning-paths/machine-learning/)
-
-🔹 [Meta AI Research](https://ai.facebook.com/)
+- [Fundamentals of Facial Recognition](https://learn.microsoft.com/en-us/training/modules/detect-analyze-faces/)
+- [Detect Objects in Images](https://learn.microsoft.com/en-us/training/modules/detect-objects-images/)
 
 🚀 Keep learning and see you at the next workshop! 🎉
