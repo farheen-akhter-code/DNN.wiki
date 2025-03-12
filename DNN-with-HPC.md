@@ -21,9 +21,20 @@
 
 ---
 
-## 📚 **1. Key Terminologies in Deep Neural Networks** 🧠  
+## 🔑 **1. Key Terminologies in High-Performance Computing (HPC) Deep Neural Networks** 🧠  
 
-### 🔑 Key Terminologies in High-Performance Computing (HPC)
+🖥️ CPU vs. GPU
+
+This image illustrates the difference between a CPU (Central Processing Unit) and a GPU (Graphics Processing Unit):
+
+<img width="450" alt="Screenshot 2025-03-11 at 6 07 07 PM" src="https://github.com/user-attachments/assets/af1f80eb-a9e7-451a-bf22-22ad55372859" />
+
+
+CPU (left side): Contains only a few powerful cores optimized for sequential processing. It handles general-purpose computing tasks efficiently but struggles with massively parallel workloads.
+
+GPU (right side): Contains thousands of smaller cores designed for parallel processing. GPUs are highly efficient for matrix operations and deep learning computations, making them ideal for high-performance computing (HPC) tasks.
+
+By leveraging GPUs over CPUs, deep learning models can process massive datasets faster and scale training workloads efficiently.
 
 #### 🚀 **Parallel Computing**
 
@@ -35,11 +46,6 @@
 - Splitting tasks across multiple nodes (computers) in an HPC cluster to enhance computational efficiency.
 - Used in deep learning for training large models with massive datasets.
 
-#### 🚀 **GPUs (Graphics Processing Units)**
-
-- Specialized processors that accelerate deep learning tasks.
-- Enable parallel computations and improve the efficiency of matrix operations in neural networks.
-
 #### 🚀 **CUDA (Compute Unified Device Architecture)**
 
 - A parallel computing platform by NVIDIA that enables GPUs to execute complex computations efficiently.
@@ -49,15 +55,6 @@
 
 - Hardware components within modern GPUs designed to accelerate matrix multiplications, crucial for AI workloads.
 - Provide significant speedups in deep learning computations.
-
-#### 🚀 **Data Parallelism vs. Model Parallelism**
-
-- **Data Parallelism**: Distributes the dataset across multiple GPUs while each GPU trains the same model.
-- **Model Parallelism**: Splits the neural network model across multiple GPUs to handle larger architectures that do not fit into a single GPU.
-
-#### 🚀 **Batch Size and Mini-Batch Processing**
-- **Batch Size**: The number of training samples processed at a time.
-- **Mini-Batch Processing**: Splits the dataset into smaller chunks to optimize GPU memory usage and computation speed.
 
 #### 🚀 **Why These Concepts Matter?**
 - These HPC concepts **enable large-scale AI training**, reducing training times from weeks to hours.
