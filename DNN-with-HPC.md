@@ -169,7 +169,7 @@ print(f"Predicted Class: {predicted_class} 🎯")
 ✅ Evaluated its accuracy on Places365 📊
 ✅ Made predictions using the trained model 🎯
 
-📌 ** Next Steps**
+📌 **Next Steps**
 
 🔹 Try different datasets 📂 – Experiment with datasets like OpenImagesV6 or other large-scale AI datasets.
 
@@ -177,7 +177,7 @@ print(f"Predicted Class: {predicted_class} 🎯")
 
 🔹 Tune hyperparameters for better accuracy ⚙️ – Adjust batch sizes, learning rates, optimizers, and augmentations to improve performance.
 
-📚 ** Additional Resources**
+📚 **Additional Resources**
 
 🔹 [NVIDIA CUDA & Tensor Cores Guide](https://developer.nvidia.com/cuda-zone)
 
