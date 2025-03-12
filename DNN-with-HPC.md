@@ -66,12 +66,16 @@ By leveraging **parallel processing, distributed computing, and GPU acceleration
 ## 🔍 **1: Access HPC Terminal via JupyterHub**
 
 1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/).
+
 2️⃣ Click CI Logon to log in using your school account.
+
 3️⃣ Select GPU & Image
+
 Once logged in:
 - Under **GPU Type**, select **RTX A5000**.
 - Choose **2 GPU cores**.
 - In the **Image selection**, pick **Stack PyTorch 2**.
+
 4️⃣ After logging in, Welcome to JupyterLab.
 
 ## 🔍 **2. Hands-on: Loading a Large Dataset on HPC**
