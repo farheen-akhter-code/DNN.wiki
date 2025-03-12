@@ -159,7 +159,7 @@ print(f"Predicted Class: {predicted_class} 🎯")
 
 ---
 
-🎉 Wrap-Up & Next Steps
+## 🎉 Wrap-Up & Next Steps
 
 🎯 Congratulations! You’ve just built and trained your first Deep Neural Network on HPC! 🚀
 
@@ -169,7 +169,7 @@ print(f"Predicted Class: {predicted_class} 🎯")
 ✅ Evaluated its accuracy on Places365 📊
 ✅ Made predictions using the trained model 🎯
 
-📌** Next Steps**
+📌 ** Next Steps**
 
 🔹 Try different datasets 📂 – Experiment with datasets like OpenImagesV6 or other large-scale AI datasets.
 
@@ -177,19 +177,14 @@ print(f"Predicted Class: {predicted_class} 🎯")
 
 🔹 Tune hyperparameters for better accuracy ⚙️ – Adjust batch sizes, learning rates, optimizers, and augmentations to improve performance.
 
-📚** Additional AI & HPC Resources**
-
-**Deep Learning & Frameworks**
-
-🔹 [TensorFlow Documentation](https://www.tensorflow.org/)🔹 [Keras Documentation](https://keras.io/)🔹 [Deep Learning Book by Ian Goodfellow](https://www.deeplearningbook.org/)
-
-**HPC & Parallel Computing**
+📚 ** Additional Resources**
 
 🔹 [NVIDIA CUDA & Tensor Cores Guide](https://developer.nvidia.com/cuda-zone)
+
 🔹 [Microsoft Learn - HPC & AI Training](https://learn.microsoft.com/en-us/training/paths/high-performance-computing-ai/)
+
 🔹 [AWS Machine Learning Training](https://aws.amazon.com/training/learning-paths/machine-learning/)
-🔹 Google Cloud AI & ML Training
-🔹 IBM AI & HPC Research🔹 
-[Meta AI Research](https://ai.facebook.com/)
+
+🔹 [Meta AI Research](https://ai.facebook.com/)
 
 🚀 Keep learning and see you at the next workshop! 🎉
