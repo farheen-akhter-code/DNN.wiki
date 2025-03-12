@@ -66,10 +66,27 @@ By leveraging **parallel processing, distributed computing, and GPU acceleration
 
 ## 🔍 **2. Hands-on: Loading a Large Dataset on HPC**
 
-### 🚀 Step 1: Log in to CSUSB's HPC
+### 🚀 Step 1: Access the HPC Portal
 
+1. Open your browser and go to [CSUSB HPC Nautilus Portal](https://csusb-hpc.nrp-nautilus.io/hub/spawn).
+2. Log in using your **CSUSB credentials**.
 
-### 📂 Step 2: Load the Places365 Dataset
+### 🎯 Step 2: Select GPU & Image
+
+Once logged in:
+1. Under **GPU Type**, select **RTX A5000**.
+2. Choose **2 GPU cores**.
+3. In the **Image selection**, pick **Stack PyTorch 2**.
+
+### ❓ Why Use 2 GPU Cores and RTX A5000?
+We are working with **huge datasets** that require powerful GPUs for efficient computation. 
+
+### 🏞️ **Places365** (PyTorch)
+- A large-scale dataset used for **scene classification**.
+- Contains **~1.8 million** images spanning **365 categories**.
+- Needs **significant GPU power** for training deep neural networks.
+
+### 📂 Step 3: Load the Places365 Dataset
 
 [Chatgpt Code Conversation](https://chatgpt.com/share/67d0f4af-9c8c-8008-b2ae-4ca613a0ec40)
 
