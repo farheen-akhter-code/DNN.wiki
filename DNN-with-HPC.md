@@ -30,9 +30,9 @@ This image illustrates the difference between a CPU (Central Processing Unit) an
 <img width="450" alt="Screenshot 2025-03-11 at 6 07 07 PM" src="https://github.com/user-attachments/assets/af1f80eb-a9e7-451a-bf22-22ad55372859" />
 
 
-CPU (left side): Contains only a few powerful cores optimized for sequential processing. It handles general-purpose computing tasks efficiently but struggles with massively parallel workloads.
+**CPU (left side)**: Contains only a few powerful cores optimized for sequential processing. It handles general-purpose computing tasks efficiently but struggles with massively parallel workloads.
 
-GPU (right side): Contains thousands of smaller cores designed for parallel processing. GPUs are highly efficient for matrix operations and deep learning computations, making them ideal for high-performance computing (HPC) tasks.
+**GPU (right side)**: Contains thousands of smaller cores designed for parallel processing. GPUs are highly efficient for matrix operations and deep learning computations, making them ideal for high-performance computing (HPC) tasks.
 
 By leveraging GPUs over CPUs, deep learning models can process massive datasets faster and scale training workloads efficiently.
 
@@ -126,6 +126,7 @@ class DeepCNN(nn.Module):
 model = DeepCNN().to(device)
 print("Model created!")
 ```
+## 🏗️ **4. Evaluating the Model**
 
 ### 🚀 Step 4: Evaluate Model on Test Data
 
@@ -143,6 +144,7 @@ with torch.no_grad():
 accuracy = 100 * correct / total
 print(f"Test Accuracy: {accuracy:.2f}% 🎯")
 ```
+## 🔮 5. Making Predictions
 
 ### 🚀 Step 5: Making Predictions
 
@@ -157,3 +159,37 @@ print(f"Predicted Class: {predicted_class} 🎯")
 
 ---
 
+🎉 Wrap-Up & Next Steps
+
+🎯 Congratulations! You’ve just built and trained your first Deep Neural Network on HPC! 🚀
+
+✅ Loaded and prepared the dataset 📂
+✅ Built a deep learning model optimized for multi-GPU HPC training 🏗️
+✅ Trained the model using distributed computing 🔄
+✅ Evaluated its accuracy on Places365 📊
+✅ Made predictions using the trained model 🎯
+
+📌** Next Steps**
+
+🔹 Try different datasets 📂 – Experiment with datasets like OpenImagesV6 or other large-scale AI datasets.
+
+🔹 Experiment with model architectures 🏗️ – Try deeper CNNs, Vision Transformers (ViTs), or other state-of-the-art models.
+
+🔹 Tune hyperparameters for better accuracy ⚙️ – Adjust batch sizes, learning rates, optimizers, and augmentations to improve performance.
+
+📚** Additional AI & HPC Resources**
+
+**Deep Learning & Frameworks**
+
+🔹 [TensorFlow Documentation](https://www.tensorflow.org/)🔹 [Keras Documentation](https://keras.io/)🔹 [Deep Learning Book by Ian Goodfellow](https://www.deeplearningbook.org/)
+
+**HPC & Parallel Computing**
+
+🔹 [NVIDIA CUDA & Tensor Cores Guide](https://developer.nvidia.com/cuda-zone)
+🔹 [Microsoft Learn - HPC & AI Training](https://learn.microsoft.com/en-us/training/paths/high-performance-computing-ai/)
+🔹 [AWS Machine Learning Training](https://aws.amazon.com/training/learning-paths/machine-learning/)
+🔹 Google Cloud AI & ML Training
+🔹 IBM AI & HPC Research🔹 
+[Meta AI Research](https://ai.facebook.com/)
+
+🚀 Keep learning and see you at the next workshop! 🎉
