@@ -77,12 +77,13 @@ Once logged in:
 - In the **Image selection**, pick **Stack PyTorch 2**.
 
 4️⃣ After logging in, Welcome to JupyterLab.
+---
 
 ## 🔍 **2. Hands-on: Loading a Large Dataset on HPC**
 
 We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code. Follow these steps to access JupyterHub on HPC.
 
-🚀 **Step 1**: Log In to HPC with CI Logon 🔐
+### 🚀 **Step 1**: Log In to HPC with CI Logon 🔐
 
 Let’s get you authenticated! Here’s how:
 
@@ -97,7 +98,7 @@ Let’s get you authenticated! Here’s how:
 - Check "Remember this selection" to save time next login. ✅
 - Click Log On to proceed. 🚀
 
-🖥️ **Step 2**: Launch Your JupyterHub Server
+### 🖥️ **Step 2**: Launch Your JupyterHub Server
 
 Your HPC Jupyter environment is ready—let’s start coding!
 
