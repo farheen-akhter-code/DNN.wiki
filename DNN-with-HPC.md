@@ -66,28 +66,75 @@ By leveraging **parallel processing, distributed computing, and GPU acceleration
 
 ## 🔍 **2. Hands-on: Loading a Large Dataset on HPC**
 
-### 🚀 Step 1: Access the HPC Portal
+We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code. Follow these steps to access JupyterHub on HPC.
 
-1. Open your browser and go to [CSUSB HPC Nautilus Portal](https://csusb-hpc.nrp-nautilus.io/hub/spawn).
-2. Log in using your **CSUSB credentials**.
+🚀 Step 1: Log In to HPC with CI Logon 🔐
 
-### 🎯 Step 2: Select GPU & Image
+Let’s get you authenticated! Here’s how:
+
+1️⃣ Go to the CI Logon Portal
+
+Open [CI Logon](https://csusb-hpc.nrp-nautilus.io/) in your browser.
+
+Click Sign in with CILogon
+
+2️⃣ Select Your Identity Provider & Log In
+
+Choose "California State University, San Bernardino" 🎓 from the dropdown.
+Check "Remember this selection" to save time next login. ✅
+Click Log On to proceed. 🚀
+
+🖥️ Step 2: Launch Your JupyterHub Server
+
+Now that you’re logged in, let’s start Jupyter on HPC!
+
+1️⃣ Go to Server Options
+
+Once inside JupyterHub, you’ll see a server configuration page.
+
+Select GPU & Image
 
 Once logged in:
 1. Under **GPU Type**, select **RTX A5000**.
 2. Choose **2 GPU cores**.
 3. In the **Image selection**, pick **Stack PyTorch 2**.
 
+Click the big orange Start button to launch your Jupyter environment! 🎉
+Stopping Your Server: When finished, go to File > Hub Control Panel > Stop Server to properly exit.
+
 ### ❓ Why Use 2 GPU Cores and RTX A5000?
 We are working with **huge datasets** that require powerful GPUs for efficient computation. 
+2️⃣ Start Your Server! 🚀
+
+🏃‍♀️ Step 3: Get to Work in JupyterHub
+
+Your HPC Jupyter environment is ready—let’s start coding!
+
+1️⃣ Check Out the Launcher Page
+
+You’ll see several options like:
+Notebook: Start a Jupyter Notebook (e.g., Python 3 🐍).
+Console: Open a Python console for quick commands 📟.
+Other: Access Terminal, Text File, Markdown File, or Help 📚.
+
+2️⃣ Open a Notebook or File
+
+Click Notebook → Python 3 (ipykernel) to start coding! ✍️
+
+You can also browse and open existing files. 📂
+
+3️⃣ Run Your Code & Save Your Work
+
+Type your Python code and press Shift + Enter to run.
+
+Save often to keep your work safe! 💾
+
+### 📂 Step 3: Load the Places365 Dataset
 
 ### 🏞️ **Places365** (PyTorch)
 - A large-scale dataset used for **scene classification**.
 - Contains **~1.8 million** images spanning **365 categories**.
 - Needs **significant GPU power** for training deep neural networks.
-
-### 📂 Step 3: Load the Places365 Dataset
-
 [Chatgpt Code Conversation](https://chatgpt.com/share/67d0f4af-9c8c-8008-b2ae-4ca613a0ec40)
 
 ```python
