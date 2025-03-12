@@ -46,11 +46,6 @@ By leveraging GPUs over CPUs, deep learning models can process massive datasets 
 - Splitting tasks across multiple nodes (computers) in an HPC cluster to enhance computational efficiency.
 - Used in deep learning for training large models with massive datasets.
 
-#### 🚀 **CUDA (Compute Unified Device Architecture)**
-
-- A parallel computing platform by NVIDIA that enables GPUs to execute complex computations efficiently.
-- Used for optimizing deep learning training on HPC.
-
 #### 🚀 **Tensor Cores**
 
 - Hardware components within modern GPUs designed to accelerate matrix multiplications, crucial for AI workloads.
@@ -120,7 +115,8 @@ Your HPC Jupyter environment is ready—let’s start coding!
 - Type your Python code and press Shift + Enter to run.
 - Save often to keep your work safe! 💾
 
-### ❓ Why Use 2 GPU Cores and RTX A5000?
+❓ **Why Use 2 GPU Cores and RTX A5000?**
+
 We are working with **huge datasets** that require powerful GPUs for efficient computation. 
 
 ### 📂 Step 3: Load the Places365 Dataset
