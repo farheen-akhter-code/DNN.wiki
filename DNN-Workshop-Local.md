@@ -249,7 +249,7 @@ The following graph shows the **loss (error) reduction** during training. The lo
 
 ### Step 10: Add a New Code Cell
 
-[ChatGPT Code Conversation](https://chatgpt.com/share/67d319be-3320-8008-ab28-a49a95ea35f6)
+[ChatGPT explanation for code](https://chatgpt.com/share/67d319be-3320-8008-ab28-a49a95ea35f6)
 
 ```python
 loss, accuracy = model.evaluate(X_test, y_test_encoded)
@@ -266,7 +266,7 @@ print(f"Test Accuracy: {accuracy * 100:.2f}% 🎉")
 
 ### Step 12: Add a New Code Cell
 
-[ChatGPT Code Conversation](https://chatgpt.com/share/67d319d4-ece8-8008-bd15-9a344375cd8a)
+[ChatGPT explanation for code](https://chatgpt.com/share/67d319d4-ece8-8008-bd15-9a344375cd8a)
 
 ```python
 import numpy as np
