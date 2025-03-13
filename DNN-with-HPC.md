@@ -127,7 +127,7 @@ We are working with **huge datasets** that require powerful GPUs for efficient c
 - Contains **~1.8 million** images spanning **365 categories**.
 - Needs **significant GPU power** for training deep neural networks.
 
-[Chatgpt explanation of code](https://chatgpt.com/share/67d31c30-d214-8008-a4de-4b2ba8a25cea)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67d31c30-d214-8008-a4de-4b2ba8a25cea)
 
 ```python
 import torch
@@ -161,7 +161,7 @@ print(f"Dataset Loaded: Places365 with {len(train_dataset)} training images")
 
 ### 🚀 Step 3: Define a CNN Model
 
-[ChatGpt explanation of code](https://chatgpt.com/share/67d31c73-0a78-8008-9741-6d3899048a62)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67d31c73-0a78-8008-9741-6d3899048a62)
 
 ```python
 import torch.nn as nn
@@ -192,7 +192,7 @@ print("Model created!")
 
 ### 🚀 Step 4: Evaluate Model on Test Data
 
-[ChatGpt explanation of code](https://chatgpt.com/share/67d31c9f-9fb8-8008-9b5d-6ed60e3c83c4)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67d31c9f-9fb8-8008-9b5d-6ed60e3c83c4)
 
 ```python
 correct = 0
@@ -212,7 +212,7 @@ print(f"Test Accuracy: {accuracy:.2f}% 🎯")
 
 ### 🚀 Step 5: Making Predictions
 
-[ChatGpt explanation of code](https://chatgpt.com/share/67d31cbd-fa98-8008-8961-ca1d34ad06d3)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67d31cbd-fa98-8008-8961-ca1d34ad06d3)
 
 ```python
 import numpy as np
