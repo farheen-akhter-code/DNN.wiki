@@ -300,7 +300,7 @@ print(f"Predicted class: {predicted_class} 🎯")
 
 📚 **Additional AI Resources**
 
-- [Google TensorFlow Documentation](https://www.tensorflow.org/)
+- [TensorFlow Tutorial from Microsoft](https://learn.microsoft.com/en-us/training/modules/intro-computer-vision-tensorflow/)
 - [Google Keras Documentation](https://keras.io/)
 - [Train and Evaluate Models by Microsoft](https://learn.microsoft.com/en-us/training/modules/train-evaluate-deep-learn-models/)
 
