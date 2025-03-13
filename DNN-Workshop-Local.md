@@ -38,7 +38,7 @@ Source: [Google Images](https://medium.com/data-science-365/overview-of-a-neural
  
 💡 Think: How do these concepts work together to train an AI model? 🤔
 
-Neural networks are a fundamental part of artificial intelligence (AI). They learn by adjusting their internal settings based on data. This process involves two main steps: **forward propagation** (making predictions) and **backward propagation** (learning from mistakes). 
+Neural networks are a fundamental part of artificial intelligence (AI). They learn by adjusting their internal settings based on data. This process involves two main steps **forward propagation** (making predictions) and **backward propagation** (learning from mistakes). 
 
 - **Neurons** (🧠): Represented by colored circles (orange, blue, green, and purple).
 Each neuron processes inputs, applies an activation function, and passes the output to the next layer.
@@ -62,7 +62,7 @@ These parameters are adjusted during training to improve model accuracy.
   -The process of passing inputs (x1, x2) through the network to generate Predictions (y').
   -Information flows from left to right in the network.
 
--**Loss Function** (❌)
+- **Loss Function** (❌)
   -Represented by the blue oval labeled "Loss Function".
   -It calculates the difference between the Predictions (y') and True Values (y) to measure model accuracy.
   -Examples include Mean Squared Error (MSE) and Cross-Entropy Loss.
