@@ -29,6 +29,7 @@ This image illustrates the difference between a CPU (Central Processing Unit) an
 
 <img width="450" alt="Screenshot 2025-03-11 at 6 07 07 PM" src="https://github.com/user-attachments/assets/af1f80eb-a9e7-451a-bf22-22ad55372859" />
 
+Source: [Google Images](https://blogs.nvidia.com/blog/whats-the-difference-between-a-cpu-and-a-gpu/)
 
 **CPU (left side)**: Contains only a few powerful cores optimized for sequential processing. It handles general-purpose computing tasks efficiently but struggles with massively parallel workloads.
 
