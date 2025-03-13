@@ -58,28 +58,28 @@ Each neuron processes inputs, applies an activation function, and passes the out
 These parameters are adjusted during training to improve model accuracy.
 
 - **Forward Propagation** (➡️)
-  -Represented by the red arrow at the top.
-  -The process of passing inputs (x1, x2) through the network to generate Predictions (y').
-  -Information flows from left to right in the network.
+  - Represented by the red arrow at the top.
+  - The process of passing inputs (x1, x2) through the network to generate Predictions (y').
+  - Information flows from left to right in the network.
 
 - **Loss Function** (❌)
-  -Represented by the blue oval labeled "Loss Function".
-  -It calculates the difference between the Predictions (y') and True Values (y) to measure model accuracy.
-  -Examples include Mean Squared Error (MSE) and Cross-Entropy Loss.
+  - Represented by the blue oval labeled "Loss Function".
+  - It calculates the difference between the Predictions (y') and True Values (y) to measure model accuracy.
+  - Examples include Mean Squared Error (MSE) and Cross-Entropy Loss.
 
 - **Optimizer** (🔄)
-  -Represented by the red oval labeled "Optimizer".
-  -It updates Weights using techniques like Stochastic Gradient Descent (SGD) or Adam to minimize the Loss Function.
+  - Represented by the red oval labeled "Optimizer".
+  - It updates Weights using techniques like Stochastic Gradient Descent (SGD) or Adam to minimize the Loss Function.
 
 - **Backpropagation** (🔙)
-  -Represented by the red arrow at the bottom.
-  -It is the process of adjusting weights and biases by moving backward from the Loss Function to the Optimizer.
-  -Ensures that the model learns by reducing prediction errors iteratively.
+  - Represented by the red arrow at the bottom.
+  - It is the process of adjusting weights and biases by moving backward from the Loss Function to the Optimizer.
+  - Ensures that the model learns by reducing prediction errors iteratively.
 
 - **Epochs & Batch Size** (🔁)
-  -The blue circular arrows indicate the iterative training process.
-  -Epochs: The number of times the entire dataset is processed.
-  -Batch Size: The amount of data used in one training step before updating weights.
+  - The blue circular arrows indicate the iterative training process.
+  - Epochs: The number of times the entire dataset is processed.
+  - Batch Size: The amount of data used in one training step before updating weights.
 
 ### 🚀 Step 1: Forward Propagation (Making Predictions)
 
