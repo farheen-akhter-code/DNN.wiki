@@ -9,10 +9,15 @@
 ## 📌 What You Will Learn 🧠💡
 
 ✅ What datasets are and why they matter 📂
+
 ✅ How to **prepare and process** real-world data 🔍
+
 ✅ How to **build** a Deep Neural Network 🏗️
+
 ✅ How to **train and evaluate** the DNN 🔄
+
 ✅ How to **visualize** training results 📈
+
 ✅ Hands-on coding with **Google Colab** for easy Python use 💻
 
 ---
@@ -282,9 +287,13 @@ print(f"Predicted class: {predicted_class} 🎯")
 🎯 Congratulations! You’ve just built and trained your first Deep Neural Network! 🚀
 
 ✅ Loaded and prepared the dataset 📂
+
 ✅ Built a deep learning model 🏗️
+
 ✅ Trained the model 🔄
+
 ✅ Evaluated its accuracy 📊
+
 ✅ Made predictions 🎯
 
 📌 **Next Steps**: Try different datasets 📂, Experiment with model architectures 🏗️
